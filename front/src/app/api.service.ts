@@ -10,6 +10,47 @@ export interface Info {
   version: string;
 }
 
+/** Une dimension de l'enquête (suspect, lieu, objet...) et ses valeurs possibles, dans l'ordre de l'API. */
+export interface Variable {
+  code: string;
+  valeurs: string[];
+}
+
+export interface Indice {
+  id: number;
+  libelle: string;
+}
+
+export interface Enquete {
+  id: number;
+  titre: string;
+  variables: Variable[];
+  indices: Indice[];
+}
+
+export interface FiltrageRequete {
+  indicesActifsIds: number[];
+  /** code de variable -> valeur choisie ; vide = aucune hypothèse */
+  hypothese: Record<string, string>;
+}
+
+export interface ComptageValeur {
+  valeur: string;
+  scenarios: number;
+}
+
+export interface ComptageVariable {
+  variable: string;
+  valeurs: ComptageValeur[];
+}
+
+export interface Filtrage {
+  totalScenariosCompatibles: number;
+  noeudsVisites: number;
+  comptageParVariable: ComptageVariable[];
+}
+
+/** F3 : réponse de la vérification d'un trajet ; dureeMinimale vaut null quand aucun chemin. */
 export interface VerificationTrajet {
   depart: string;
   arrivee: string;
@@ -26,6 +67,15 @@ export class ApiService {
     return this.http.get<Info>(`${API_URL}/info`);
   }
 
+  enquete(id: number): Observable<Enquete> {
+    return this.http.get<Enquete>(`${API_URL}/joueur/enquetes/${id}`);
+  }
+
+  filtrer(enqueteId: number, requete: FiltrageRequete): Observable<Filtrage> {
+    return this.http.post<Filtrage>(`${API_URL}/joueur/enquetes/${enqueteId}/filtrages`, requete);
+  }
+
+  /** F3 : le trajet est-il possible dans le temps écoulé ? */
   verifierTrajet(depart: string, arrivee: string, duree: number): Observable<VerificationTrajet> {
     return this.http.get<VerificationTrajet>(`${API_URL}/campus/trajets/verification`, {
       params: { depart, arrivee, duree },
