@@ -1,0 +1,45 @@
+```html
+<h2>Vérifier un trajet</h2>
+
+<p>Un suspect a été vu dans deux bâtiments. A-t-il eu le temps de faire le trajet ?</p>
+
+<form (submit)="$event.preventDefault(); verifier(depart.value, arrivee.value, duree.value)">
+  <label>
+    Départ
+    <input #depart placeholder="VEIL" required />
+  </label>
+
+  <label>
+    Arrivée
+    <input #arrivee placeholder="RAM" required />
+  </label>
+
+  <label>
+    Temps écoulé (min)
+    <input #duree type="number" min="0" required />
+  </label>
+
+  <button type="submit">Vérifier</button>
+</form>
+
+@if (erreur()) {
+  <p class="erreur" role="alert">{{ erreur() }}</p>
+}
+
+@if (resultat(); as r) {
+  @if (r.possible) {
+    <p class="succes">
+      ✅ Trajet possible : il faut au minimum {{ r.dureeMinimale }} min.
+    </p>
+  } @else if (r.dureeMinimale === null) {
+    <p class="erreur">
+      ❌ Aucun chemin ne relie ces deux bâtiments.
+    </p>
+  } @else {
+    <p class="erreur">
+      ❌ Trajet impossible : il faut au minimum {{ r.dureeMinimale }} min,
+      seulement {{ r.tempsEcoule }} min se sont écoulées.
+    </p>
+  }
+}
+```

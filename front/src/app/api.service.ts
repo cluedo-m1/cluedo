@@ -10,11 +10,25 @@ export interface Info {
   version: string;
 }
 
+export interface VerificationTrajet {
+  depart: string;
+  arrivee: string;
+  tempsEcoule: number;
+  possible: boolean;
+  dureeMinimale: number | null;
+}
+
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private readonly http = inject(HttpClient);
 
   info(): Observable<Info> {
     return this.http.get<Info>(`${API_URL}/info`);
+  }
+
+  verifierTrajet(depart: string, arrivee: string, duree: number): Observable<VerificationTrajet> {
+    return this.http.get<VerificationTrajet>(`${API_URL}/campus/trajets/verification`, {
+      params: { depart, arrivee, duree },
+    });
   }
 }
