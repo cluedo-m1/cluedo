@@ -69,6 +69,15 @@ export interface Filtrage {
   comptageParVariable: ComptageVariable[];
 }
 
+/** F3 : réponse de la vérification d'un trajet ; dureeMinimale vaut null quand aucun chemin. */
+export interface VerificationTrajet {
+  depart: string;
+  arrivee: string;
+  tempsEcoule: number;
+  possible: boolean;
+  dureeMinimale: number | null;
+}
+
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private readonly http = inject(HttpClient);
@@ -85,5 +94,12 @@ export class ApiService {
 
   filtrer(enqueteId: number, requete: FiltrageRequete): Observable<Filtrage> {
     return this.http.post<Filtrage>(`${API_URL}/joueur/enquetes/${enqueteId}/filtrages`, requete);
+  }
+
+  /** F3 : le trajet est-il possible dans le temps écoulé ? */
+  verifierTrajet(depart: string, arrivee: string, duree: number): Observable<VerificationTrajet> {
+    return this.http.get<VerificationTrajet>(`${API_URL}/campus/trajets/verification`, {
+      params: { depart, arrivee, duree },
+    });
   }
 }
