@@ -9,7 +9,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.util.*;
 
-@Repository
+@Repository("generationEnquetePersistenceAdapter")
 public class EnquetePersistenceAdapter implements EnqueteRepository {
 
     private final EnqueteJpaRepository jpa;
