@@ -190,6 +190,10 @@ Pour la rédaction de cette section, l’IA a été utilisée comme aide à la f
 
 # Annexe : part IA et part humaine du dossier de lancement
 
+![Part IA par compétence](part-ia/dossier-lancement.png){ width=60% }
+
+# Annexe : part IA et part humaine de la v0.1.0
+
 ![Part IA par compétence de l'équipe, v0.1.0](part-ia.svg){ width=100% }
 
 Chiffres obtenus en faisant la moyenne des estimations des quatre features (F1 à F4), déclarées dans leurs fiches.
