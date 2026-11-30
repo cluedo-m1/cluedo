@@ -190,8 +190,11 @@ Pour la rédaction de cette section, l’IA a été utilisée comme aide à la f
 
 # Annexe : part IA et part humaine du dossier de lancement
 
-![Part IA par compétence](part-ia/dossier-lancement.png){ width=60% }
+![Part IA par compétence de l'équipe, v0.1.0](part-ia.svg){ width=100% }
 
+Chiffres obtenus en faisant la moyenne des estimations des quatre features (F1 à F4), déclarées dans leurs fiches.
+
+Le seul dépassement concerne le Code (73 % pour un plafond de 70 %). Il s'explique par le code technique (persistance JPA, API REST, écrans Angular), généré avec l'IA puis relu, pour livrer les quatre features de bout en bout dans le délai ; le détail par feature figure dans chaque fiche. Le haut niveau reste sous ses plafonds, avec 27 % en moyenne pour 30 % autorisés : l'idéation, la conception et l'algorithmique sont restées principalement humaines.
 <!--
 Responsable : ... [30 mots + le graphe]
 1. Fixez en équipe doc/part-ia/plafonds.json : plafonds communs à tous les livrables,
