@@ -914,13 +914,19 @@ les tests des algorithmes et la maintenance de l'application.
 | Back | Java / Spring Boot | Algorithmes de génération, déduction, vérification de solution unique et difficulté |
 | BD | PostgreSQL | Stockage des enquêtes, suspects, indices, solutions et joueurs |
 
-<!-- ![](img/architecture.png){width=45%} -->
+![Architecture de PROCTOR : front Angular, API REST, back hexagonal et base de données](img/architecture.svg){ width=100% }
 
 # Démarche pour chaque feature
 
+Chaque feature suit les cinq étapes ci-dessous, dans l'ordre : on ne commence une étape que lorsque la précédente est terminée.
+
 | Étape | Ce qu'on fait | Terminé quand |
-|-----|---------------|----------|
-|  |  |  |
+|:-------------|:----------------------------------------|:------------------------------|
+| 1. Idéation | Besoin et scénario d'usage, algorithme retenu, complexité, alternatives écartées, impact sur le schéma et l'API, critères d'acceptation ; issue GitHub et fiche `doc/features/` | La fiche est relue et validée par un autre membre |
+| 2. Back | Migration Flyway, domaine en Java pur (modèle, règles, algorithme), ports et service, adaptateur de persistance, assemblage Spring | Le code compile et le test d'architecture ArchUnit passe |
+| 3. Tests | Cas nominaux, cas limites et propriétés de l'algorithme, services avec de faux adaptateurs, tests d'intégration | `./gradlew build` passe et chaque critère d'acceptation est couvert par un test |
+| 4. API REST | Endpoints sous `/api/v1`, DTO validés, erreurs `problem+json`, OpenAPI, tests de l'API | Les endpoints sont visibles dans Swagger UI et les tests de l'API passent |
+| 5. Front | Écrans qui consomment uniquement l'API REST | Le scénario se joue de bout en bout, la pull request est relue et la fiche complétée avec son araignée |
 
 # Protocole d'usage de l'IA
 
