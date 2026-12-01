@@ -313,11 +313,11 @@ Le taux de couverture reste à mesurer.
 
 ### Araignée part IA / part humaine
 
-**[À INSÉRER : araignée de F1]**
+![Part IA par compétence : F1 Affaire sous contrainte](part-ia/f1-affaire-sous-contrainte.svg)
 
 ### Diagramme de classe
 
-**[À INSÉRER : diagramme de classe de F1]**
+![Diagramme de classe du module Affaire tirée sous contraintes (F1)](outils/F1-diagramme-classes.pdf)
 
 ## F2 : Moteur de déduction (v0.1.0)
 
@@ -454,7 +454,7 @@ Pour l'implémentation, j'ai privilégié une approche guidée par TODO : l'IA m
 
 ### Diagramme de classe
 
-![Diagramme de classe du module solveur (F2)](img/f2-diagramme-classe.png)
+![Diagramme de classe du module solveur (F2)](outils/f2-diagramme-classe.svg)
 
 ## F3 : Graphe spatio-temporel du campus (v0.1.0)
 
@@ -534,15 +534,6 @@ Dijkstra est donc le meilleur compromis pour notre fonctionnalité, car il calcu
 - **API** : `GET /api/v1/campus/trajets/verification?depart=…&arrivee=…&duree=…` (le trajet est-il possible ?) ; codes : 200 si OK, 400 si la requête est invalide, 404 si un bâtiment n'existe pas (format problem+json)
 - **Front** : écran de vérification d'un trajet, à l'adresse `/trajets`
 
-### Critères d'acceptation
-
-- [x] Règle principale : le trajet est impossible si la durée minimale nécessaire est supérieure au temps écoulé entre les deux observations.
-- [x] Égalité : si la durée minimale est égale au temps écoulé, le trajet est considéré comme possible.
-- [x] Même lieu : si les deux observations ont lieu au même endroit, le déplacement est considéré comme possible.
-- [x] Absence de chemin : si aucun chemin ne relie les deux lieux, le trajet est considéré comme impossible.
-- [x] Requête invalide : si un paramètre est manquant ou si la durée est négative, l'API répond 400.
-- [x] Bâtiment inconnu : si l'un des deux lieux n'existe pas, l'API répond 404.
-
 ### Limites connues
 
 - Les lieux sont des bâtiments, pas des salles : c'est plus simple pour une première version, les salles pourront venir plus tard.
@@ -582,7 +573,7 @@ Non réalisé : tests de propriétés sur des graphes aléatoires.
 
 ### Diagramme de classe
 
-**[À INSÉRER : diagramme de classe de F3]**
+![Diagramme de classe du module Graphe spatio-temporel du campus (F3)](outils/f3-diagramme-classe.jpeg)
 
 ## F4 : Filtrage d'hypothèses (v0.1.0)
 
