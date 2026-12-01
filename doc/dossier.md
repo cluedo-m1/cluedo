@@ -912,14 +912,6 @@ les tests des algorithmes et la maintenance de l'application.
 | Back | Java / Spring Boot | Algorithmes de génération, déduction, vérification de solution unique et difficulté |
 | BD | PostgreSQL | Stockage des enquêtes, suspects, indices, solutions et joueurs |
 
-<!-- ![](img/architecture.png){width=45%} -->
-
-# Démarche pour chaque feature
-
-| Étape | Ce qu'on fait | Terminé quand |
-|-----|---------------|----------|
-|  |  |  |
-
 # Protocole d'usage de l'IA
 
 ## Principe :
