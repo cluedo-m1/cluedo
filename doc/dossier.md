@@ -513,17 +513,15 @@ Ce problème est difficile à résoudre manuellement, car le chemin le plus cour
 
 Le modèle repose sur un graphe représentant le campus :
 
-- Lieu (Sommet) : représente un bâtiment du campus (BU, amphi, laboratoire, restaurant, etc.).
-- Connexion (Arc) : représente un déplacement possible d'un lieu vers un autre, avec une durée associée en minutes.
-- Observation : représente la présence d'un suspect dans un lieu à un instant précis.
-- Suspect : entité à laquelle sont associées les différentes observations.
+- Bâtiment (sommet) : un lieu du campus, identifié par un code (BU, RU, MDE…).
+- Connexion (arc) : un déplacement possible d'un bâtiment vers un autre, avec une durée en minutes.
+- Graphe : pour chaque bâtiment, la liste des connexions qui en partent (liste d'adjacence).
 
-Entité pivot : le suspect, car on analyse ses observations successives pour vérifier la cohérence de ses déplacements.
+Entité pivot : la connexion, car c'est elle qui porte la durée utilisée par l'algorithme. Les observations et les suspects seront modélisés en v0.2.0, avec les témoignages.
 
 Invariants (règles toujours vraies) :
 
 - Les durées des connexions sont strictement positives.
-- Chaque observation possède un lieu et un horodatage.
 - Un déplacement est impossible si la durée minimale du trajet est supérieure au temps écoulé entre deux observations.
 - Si les deux observations concernent le même lieu, le déplacement est considéré comme possible.
 - Si aucun chemin ne relie les deux lieux, le déplacement est impossible.
@@ -552,6 +550,7 @@ Resto → Amphi : 1 min,
 Amphi → Labo : 3 min,
 Resto → Labo : 7 min
 
+Le chemin le plus court est BU → Resto → Amphi → Labo (2 + 1 + 3 = 6 min) : il bat le chemin direct BU → Amphi → Labo (4 + 3 = 7 min).
 Si un suspect est vu à la BU à 14h00 puis au laboratoire à 14h05, le déplacement est impossible car il faudrait au minimum 6 minutes.
 
 Complexité :
@@ -578,6 +577,15 @@ Dijkstra est donc le meilleur compromis pour notre fonctionnalité, car il calcu
 - Les arcs : le graphe est orienté dans le code (chaque connexion va d'un lieu vers un autre), mais les données du campus ont pour l'instant une connexion dans chaque sens avec la même durée, car le campus ne comporte pas de sens unique.
 - Pas encore de carte du campus à l'écran : le joueur saisit les codes des bâtiments à la main. Une carte et un endpoint `GET /api/v1/campus/graphe` sont prévus pour une version suivante.
 - Les observations des suspects ne sont pas encore enregistrées : c'est le joueur qui saisit le temps écoulé. Elles viendront avec les témoignages, en v0.2.0.
+
+### Critères d'acceptation
+
+- [x] Règle principale : le trajet est impossible si la durée minimale nécessaire est supérieure au temps écoulé entre les deux observations.
+- [x] Égalité : si la durée minimale est égale au temps écoulé, le trajet est considéré comme possible.
+- [x] Même lieu : si les deux observations ont lieu au même endroit, le déplacement est considéré comme possible.
+- [x] Absence de chemin : si aucun chemin ne relie les deux lieux, le trajet est considéré comme impossible.
+- [x] Requête invalide : si un paramètre est manquant ou si la durée est négative, l'API répond 400.
+- [x] Bâtiment inconnu : si l'un des deux lieux n'existe pas, l'API répond 404.
 
 ### Tests
 
@@ -610,7 +618,7 @@ Non réalisé : tests de propriétés sur des graphes aléatoires.
 
 ### Diagramme de classe
 
-![Diagramme de classe du module Graphe spatio-temporel du campus (F3)](outils/f3-diagramme-classe.jpeg)
+![Diagramme de classe du module Graphe spatio-temporel du campus (F3)](outils/f3-diagramme-classe.svg)
 
 ## F4 : Filtrage d'hypothèses (v0.1.0)
 
