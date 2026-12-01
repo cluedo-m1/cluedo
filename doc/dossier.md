@@ -294,7 +294,34 @@ Commandes de validation réussies :
 La communication entre Angular et Spring Boot a également
 été vérifiée manuellement.
 
-Le taux de couverture reste à mesurer.
+
+#### Couverture des tests (JaCoCo)
+
+La couverture des tests a été mesurée le 1er décembre 2026
+sur la branche `develop`, après l'intégration des quatre features.
+
+| Couche de la F1 | Instructions | Branches |
+|---|---:|---:|
+| Domaine métier | 97 % | 91 % |
+| API REST | 94 % | 100 % |
+| Services applicatifs | 77 % | N/A |
+| Persistance | 98 % | 100 % |
+| Configuration | 100 % | N/A |
+
+Le domaine métier, qui contient les algorithmes de génération
+et de vérification de l'unicité, atteint une couverture de
+97 % des instructions et de 91 % des branches.
+
+Sur les 196 lignes du domaine métier, 192 sont couvertes.
+Les 26 méthodes et les 15 classes comptabilisées par JaCoCo
+sont également couvertes.
+
+La commande suivante a été exécutée avec succès :
+
+`./gradlew clean test jacocoTestReport`
+
+Une amélioration possible consiste à renforcer la couverture
+des services applicatifs, actuellement de 77 %.
 
 ### Part IA / part humaine
 
