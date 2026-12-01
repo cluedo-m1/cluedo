@@ -527,8 +527,6 @@ Suite de l'exemple : `Lieu = {imprimante, serveur}`. Le retour arrière choisit 
 | `ResoudreEnqueteServiceTest` | 4 | cas nominaux, variable inconnue, enquête incohérente |
 | `DeductionControllerIT` | 3 | API : 200, 400, 422 |
 
-Couverture du module : XX % (JaCoCo, paquet `fr.miage.cluedo.solveur`).
-
 Les tests ont été vérifiés en cassant volontairement le code : remplacer la copie par le domaine lui-même dans `sauvegarder` fait échouer le test d'indépendance de la sauvegarde.
 
 ### Part IA / part humaine
