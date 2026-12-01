@@ -60,6 +60,10 @@ L’histoire se déroule dans une faculté imaginaire peuplée de personnages in
 
 Les enquêtes s’inspirent de situations réalistes pouvant survenir dans un environnement universitaire, comme une fuite de sujet d’examen, une intrusion sur un serveur ou la disparition de matériel.
 
+Le campus est représenté comme un plan : les bâtiments sont reliés par des chemins, chacun avec une durée de trajet à pied. Le joueur peut ainsi vérifier si un suspect a vraiment eu le temps de se rendre d'un bâtiment à un autre entre deux moments où il a été vu.
+
+Le jeu calcule toujours l'itinéraire le plus rapide, qui n'est pas forcément le chemin direct : passer par le restaurant universitaire peut faire gagner du temps entre la bibliothèque et un bâtiment de cours. Les alibis deviennent ainsi vérifiables, et un trajet impossible devient un indice.
+
 ### 3.4. Une difficulté réglable
 
 Le jeu doit pouvoir proposer des enquêtes de difficultés différentes.
