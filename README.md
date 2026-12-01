@@ -4,7 +4,7 @@
 [![CI](https://github.com/cluedo-m1/cluedo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cluedo-m1/cluedo/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/cluedo-m1/cluedo?include_prereleases)](https://github.com/cluedo-m1/cluedo/releases)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-[![codecov](https://codecov.io/gh/cluedo-m1/cluedo/graph/badge.svg)](https://codecov.io/gh/cluedo-m1/cluedo)
+[![codecov](https://codecov.io/github/cluedo-m1/cluedo/graph/badge.svg?token=81ULHICD64)](https://codecov.io/github/cluedo-m1/cluedo)
 [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=cluedo-m1_cluedo&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=cluedo-m1_cluedo)
 
 
