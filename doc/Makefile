@@ -15,8 +15,8 @@ IMAGES = \
 	part-ia/dossier-lancement.png \
 	part-ia.svg \
 	outils/f1-diagramme-classe.jpeg \
-	outils/f2-diagramme-classe.svg \
-	outils/f3-diagramme-classe.jpeg \
+	outils/f2-diagramme-classe.png \
+	outils/f3-diagramme-classe.svg \
 	outils/f4-diagramme-classe.svg
 
 # ============================================================

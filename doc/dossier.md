@@ -450,6 +450,7 @@ Le module `solveur` définit son propre modèle, sans importer celui des autres 
 - **`Resultat`** : le nombre de solutions (0, 1, ou 2 pour « plusieurs ») et les domaines restants par variable.
 
 Invariants :
+
 - Pendant la propagation, un domaine ne fait que diminuer. Il ne grandit que lors d'une restauration explicite (retour arrière).
 - Un domaine n'est modifié que par `retirer`, `fixer` et `restaurer` de `Variable` : `getDomaine()` renvoie une vue en lecture seule.
 - Le constructeur de `Variable` copie l'ensemble reçu, et `sauvegarder()` renvoie une copie indépendante : modifier un domaine ne modifie jamais une sauvegarde.
@@ -464,6 +465,7 @@ Une valeur de X est **supportée** par une contrainte si, dans le domaine de Y, 
 AC-3 range tous les arcs (chaque contrainte dans les deux sens) dans une file, puis répète : il prend un arc et appelle `revise`. Si le domaine de X a changé, les valeurs d'autres variables qui s'appuyaient sur X ont peut-être perdu leur support : les arcs qui pointent vers X sont donc remis dans la file. Si un domaine devient vide, l'enquête est incohérente et l'algorithme s'arrête avec un échec. Quand la file est vide, le problème est cohérent d'arc.
 
 Exemple (enquête de référence) : `Coupable = {Alice, Bob, Chloé}`, `Lieu = {salle, imprimante, serveur}`. Les indices sont : « le lieu n'est pas la salle » (qui ramène `Lieu` à `{imprimante, serveur}`), « Alice n'a accès qu'à la salle » et « Chloé n'a accès qu'à la salle ».
+
 - `revise(Coupable, Lieu)` avec la règle d'Alice : Alice n'a aucun lieu compatible, elle est retirée. Bob et Chloé restent (la règle ne les concerne pas). `Coupable` a changé : les arcs qui pointent vers lui sont remis dans la file.
 - `revise(Coupable, Lieu)` avec la règle de Chloé : Chloé est retirée. `Coupable = {Bob}`.
 - `revise(Lieu, Coupable)` : Bob est compatible avec les deux lieux, rien n'est retiré. La file se vide.
@@ -475,6 +477,7 @@ AC-3 réduit les domaines mais ne choisit pas : ici `Lieu` reste à deux valeurs
 
 **3. Retour arrière.**
 `compterSolutions` fonctionne ainsi :
+
 1. Lancer AC-3. En cas d'échec, ou si un domaine est vide : 0 solution.
 2. Si tous les domaines sont des singletons, c'est une solution complète : on renvoie 1.
 3. Sinon, choisir une variable dont le domaine a plus d'une valeur. Pour chaque valeur de ce domaine : **sauvegarder** les domaines de toutes les variables, **fixer** la variable à cette valeur, **compter récursivement**, puis **restaurer** les domaines.
@@ -485,6 +488,7 @@ La sauvegarde est indispensable : AC-3 retire des valeurs dans des `Variable` pa
 Suite de l'exemple : `Lieu = {imprimante, serveur}`. Le retour arrière choisit `Lieu`, essaie `imprimante` (tous les domaines sont des singletons : 1 solution), restaure, essaie `serveur` (1 solution). Total 2 : l'enquête a **plusieurs** solutions. Avec l'indice supplémentaire « Bob n'a accès qu'à l'imprimante », AC-3 retire `serveur` de `Lieu` et il ne reste qu'une solution.
 
 **4. Complexité et alternatives.**
+
 - AC-3 : O(e · d³) en temps pour e arcs et des domaines d'au plus d valeurs (un arc peut être remis dans la file au plus d fois, et `revise` coûte O(d²)). Mémoire en O(e + n·d) pour n variables.
 - Retour arrière : exponentiel au pire cas (jusqu'à d^n), mais fortement élagué car AC-3 retire des valeurs avant chaque choix. Chaque niveau de récursion garde une sauvegarde des domaines, soit O(n·d) de mémoire par niveau.
 - Alternative écartée : énumérer toutes les combinaisons puis vérifier chaque indice. Elle n'élague rien : le coût est toujours d^n, y compris quand une contradiction apparaît très tôt.
@@ -556,8 +560,7 @@ Pour l'implémentation, j'ai privilégié une approche guidée par TODO : l'IA m
 
 ### Diagramme de classe
 
-![Diagramme de classe du module solveur (F2)](outils/f2-diagramme-classe.svg)
-
+![Diagramme de classe du module solveur (F2)](outils/f2-diagramme-classe.png)
 ## F3 : Graphe spatio-temporel du campus (v0.1.0)
 
 Cette feature a été réalisée par Ilies HAMADENE.
@@ -602,6 +605,7 @@ Algorithme choisi : Dijkstra avec une file de priorité (PriorityQueue en Java).
 Dijkstra permet de calculer le chemin le plus court entre deux lieux en tenant compte des durées différentes de chaque connexion.
 
 Principe :
+
 - On initialise la distance du lieu de départ à 0 et celle des autres lieux à l'infini.
 - On sélectionne le lieu non traité ayant la distance la plus faible grâce à une file de priorité.
 - On actualise les distances des lieux voisins si un chemin plus court est trouvé.
@@ -620,10 +624,12 @@ Resto → Labo : 7 min
 Si un suspect est vu à la BU à 14h00 puis au laboratoire à 14h05, le déplacement est impossible car il faudrait au minimum 6 minutes.
 
 Complexité :
+
 - Temps : O((V + E) log V), avec V le nombre de lieux et E le nombre de connexions.
 - Mémoire : O(V + E) pour stocker le graphe, les distances et la file de priorité.
 
 Alternatives écartées :
+
 - BFS (parcours en largeur) : ne tient pas compte des durées différentes entre les connexions. Il compte les arêtes et non le temps réel.
 - Floyd-Warshall : calcule les plus courts chemins entre toutes les paires de lieux. Il est moins adapté à notre besoin et possède une complexité en O(V³).
 
@@ -647,6 +653,7 @@ Dijkstra est donc le meilleur compromis pour notre fonctionnalité, car il calcu
 ### Tests
 
 13 tests pour la feature, tous verts :
+
 - 3 tests unitaires de l'algorithme (`DijkstraTest`) : exemple déroulé à la main (BU → Labo = 6), même lieu (0), absence de chemin (vide) ;
 - 7 tests du service (`VerificationTrajetServiceTest`), avec un faux campus en mémoire branché sur le port : règle principale, égalité, temps suffisant, même lieu avec un temps de 0, absence de chemin, temps négatif (400), bâtiment inconnu (404) ;
 - 3 tests d'intégration de l'API (`VerificationTrajetApiIT`) : 200, 404 et 400, avec la vraie migration V4.
@@ -675,7 +682,7 @@ Non réalisé : tests de propriétés sur des graphes aléatoires.
 
 ### Diagramme de classe
 
-![Diagramme de classe du module Graphe spatio-temporel du campus (F3)](outils/f3-diagramme-classe.jpeg)
+![Diagramme de classe du module Graphe spatio-temporel du campus (F3)](outils/f3-diagramme-classe.svg)
 
 ## F4 : Filtrage d'hypothèses (v0.1.0)
 
@@ -684,10 +691,12 @@ Cette feature a été réalisée par Nathan EULLAFFROY.
 ### Besoin et scénario d'usage
 
 **Scénario d'usage (S2) :**
+
 > En tant que joueur ou joueuse, je formule des hypothèses sur le suspect, le lieu et l'objet de l'incident. L'application met à jour dynamiquement la liste des possibles en éliminant les pistes incompatibles avec les indices déjà recueillis.
 
 **Objectif métier :**
 Au fil de l'enquête, le joueur active ou désactive les indices recueillis et sélectionne une hypothèse partielle ou complète sur `(suspect, lieu, objet)`. À chaque interaction, le système calcule :
+
 1. Le **nombre total de scénarios complets encore compatibles** (`long`) avec l'ensemble des contraintes actives ;
 2. Le **nombre de scénarios compatibles restants pour chaque valeur** (`long`) de chaque variable (permettant d'identifier les pistes éliminées à `0` et d'évaluer le poids combinatoire de chaque piste restante) ;
 3. Le **nombre de nœuds explorés** (`long`) par le solveur (indicateur mesurable de l'efficacité de l'élagage).
@@ -798,7 +807,7 @@ Pour garantir une livraison indépendante de F1 (Génération), F2 (Solveur) et 
 
 - Le module `fr.miage.cluedo.joueur` est isolé selon l'architecture hexagonale (aucune dépendance vers les autres domaines, contrôlée par `ArchitectureHexagonaleTest`).
 
-- **Base de données** : la migration Flyway est nommée `V5__filtrage_hypotheses.sql` (selon la proposition de répartition F1 = V2, F2 = V3, F3 = V4, F4 = V5 à confirmer avec l'équipe avant fusion ; en développement local, activer `spring.flyway.out-of-order=true` ou recréer le volume Docker si V5 est appliquée avant V2–V4, et ne jamais modifier une migration déjà poussée).
+- **Base de données** : la migration Flyway est `V5__filtrage_hypotheses.sql` (V2 pour la génération, V4 pour le campus). Une migration déjà poussée n'est jamais modifiée. En développement local, si V5 a été appliquée avant une migration de numéro inférieur, activer `spring.flyway.out-of-order=true` ou recréer le volume Docker.
 - **Jeu de démonstration dédié** : un fichier `src/main/resources/db/demo/R__demo_filtrage_hypotheses.sql` idempotent (`INSERT ... WHERE NOT EXISTS`) charge l'enquête *« Fuite du sujet d'examen de POO »* (`6 x 6 x 6 = 216` combinaisons et 5 indices variés).
 
 ### Impact sur les couches
@@ -911,6 +920,20 @@ les tests des algorithmes et la maintenance de l'application.
 | API REST | Spring Boot | Échanges HTTP/JSON entre Angular et Java |
 | Back | Java / Spring Boot | Algorithmes de génération, déduction, vérification de solution unique et difficulté |
 | BD | PostgreSQL | Stockage des enquêtes, suspects, indices, solutions et joueurs |
+
+![Architecture de PROCTOR : front Angular, API REST, back hexagonal et base de données](img/architecture.svg){ width=100% }
+
+# Démarche pour chaque feature
+
+Chaque feature suit les cinq étapes ci-dessous, dans l'ordre : on ne commence une étape que lorsque la précédente est terminée.
+
+| Étape | Ce qu'on fait | Terminé quand |
+|:-------------|:----------------------------------------|:------------------------------|
+| 1. Idéation | Besoin et scénario d'usage, algorithme retenu, complexité, alternatives écartées, impact sur le schéma et l'API, critères d'acceptation ; issue GitHub et fiche `doc/features/` | La fiche est relue et validée par un autre membre |
+| 2. Back | Migration Flyway, domaine en Java pur (modèle, règles, algorithme), ports et service, adaptateur de persistance, assemblage Spring | Le code compile et le test d'architecture ArchUnit passe |
+| 3. Tests | Cas nominaux, cas limites et propriétés de l'algorithme, services avec de faux adaptateurs, tests d'intégration | `./gradlew build` passe et chaque critère d'acceptation est couvert par un test |
+| 4. API REST | Endpoints sous `/api/v1`, DTO validés, erreurs `problem+json`, OpenAPI, tests de l'API | Les endpoints sont visibles dans Swagger UI et les tests de l'API passent |
+| 5. Front | Écrans qui consomment uniquement l'API REST | Le scénario se joue de bout en bout, la pull request est relue et la fiche complétée avec son araignée |
 
 # Protocole d'usage de l'IA
 

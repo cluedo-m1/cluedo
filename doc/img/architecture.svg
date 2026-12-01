@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 790" width="1140" height="790">
+<title>Architecture de PROCTOR</title>
+<defs>
+<marker id="plein" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#4a5068"/></marker>
+<marker id="creux" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L11,6 L0,12 Z" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/></marker>
+</defs>
+<rect width="1140" height="790" fill="#ffffff"/>
+<rect x="10" y="10" width="1120" height="112" rx="10" fill="#f1eefc" stroke="#c9bff2" stroke-width="1.2"/>
+<text x="570.0" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2e" text-anchor="middle">Front — Angular (navigateur, port 4200)</text>
+<rect x="30" y="48" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="162.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">F1 · Génération</text>
+<text x="162.0" y="93.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">route /generation</text>
+<rect x="302" y="48" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="434.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">F2 · Déduction</text>
+<text x="434.0" y="93.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">bouton « Résoudre l&#x27;enquête »</text>
+<rect x="574" y="48" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="706.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">F3 · Campus</text>
+<text x="706.0" y="93.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">route /trajets</text>
+<rect x="846" y="48" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="978.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">F4 · Filtrage</text>
+<text x="978.0" y="93.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">route /enquetes/:id</text>
+<text x="570.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#5a6078" text-anchor="middle">API REST /api/v1 — HTTP et JSON, erreurs problem+json, CORS limité aux origines connues</text>
+<line x1="162.0" y1="110" x2="162.0" y2="134" stroke="#4a5068" stroke-width="1.4"/>
+<polyline points="162.0,157 162.0,171" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<line x1="434.0" y1="110" x2="434.0" y2="134" stroke="#4a5068" stroke-width="1.4"/>
+<polyline points="434.0,157 434.0,171" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<line x1="706.0" y1="110" x2="706.0" y2="134" stroke="#4a5068" stroke-width="1.4"/>
+<polyline points="706.0,157 706.0,171" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<line x1="978.0" y1="110" x2="978.0" y2="134" stroke="#4a5068" stroke-width="1.4"/>
+<polyline points="978.0,157 978.0,171" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="10" y="172" width="1120" height="456" rx="10" fill="#e9f6ef" stroke="#b5dcc5" stroke-width="1.2"/>
+<text x="22" y="194" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1b1f2e" text-anchor="start">Back — Java 21, Spring Boot (port 8080), un module hexagonal par domaine fonctionnel</text>
+<text x="162.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#5a6078" text-anchor="middle">module generation</text>
+<rect x="30" y="226" width="264" height="78" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="162.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.in.web</text>
+<text x="162.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">POST /api/v1/enquetes</text>
+<text x="162.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">GET /api/v1/enquetes/{id}</text>
+<rect x="30" y="336" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="162.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">application</text>
+<text x="162.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">ports et services, sans Spring</text>
+<rect x="64" y="430" width="230" height="78" rx="5" fill="#fff1cc" stroke="#4a5068" stroke-width="1.2"/>
+<text x="179.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">domain (Java pur)</text>
+<text x="179.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">CSP / backtracking</text>
+<text x="179.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">unicité de la solution</text>
+<polyline points="162.0,304 162.0,334" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<polyline points="179.0,398 179.0,428" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="30" y="540" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="162.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.out.persistence</text>
+<text x="162.0" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">JPA et JDBC</text>
+<polyline points="47,540 47,400" fill="none" stroke="#4a5068" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#creux)"/>
+<text x="434.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#5a6078" text-anchor="middle">module solveur</text>
+<rect x="302" y="226" width="264" height="78" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="434.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.in.web</text>
+<text x="434.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">POST /api/v1/deduction/</text>
+<text x="434.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">resoudre</text>
+<rect x="302" y="336" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="434.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">application</text>
+<text x="434.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">ports et services, sans Spring</text>
+<rect x="336" y="430" width="230" height="78" rx="5" fill="#fff1cc" stroke="#4a5068" stroke-width="1.2"/>
+<text x="451.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">domain (Java pur)</text>
+<text x="451.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">AC-3 + retour arrière</text>
+<text x="451.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">0, 1 ou plusieurs solutions</text>
+<polyline points="434.0,304 434.0,334" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<polyline points="451.0,398 451.0,428" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="302" y="540" width="264" height="62" rx="5" fill="#f6f7f9" stroke="#b9bdca" stroke-width="1.2"/>
+<text x="434.0" y="576" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#5a6078" text-anchor="middle">aucune persistance</text>
+<text x="706.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#5a6078" text-anchor="middle">module campus</text>
+<rect x="574" y="226" width="264" height="78" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="706.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.in.web</text>
+<text x="706.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">GET /api/v1/campus/</text>
+<text x="706.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">trajets/verification</text>
+<rect x="574" y="336" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="706.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">application</text>
+<text x="706.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">ports et services, sans Spring</text>
+<rect x="608" y="430" width="230" height="78" rx="5" fill="#fff1cc" stroke="#4a5068" stroke-width="1.2"/>
+<text x="723.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">domain (Java pur)</text>
+<text x="723.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">Dijkstra</text>
+<text x="723.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">trajet possible ou non</text>
+<polyline points="706.0,304 706.0,334" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<polyline points="723.0,398 723.0,428" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="574" y="540" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="706.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.out.persistence</text>
+<text x="706.0" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">graphe du campus</text>
+<polyline points="591,540 591,400" fill="none" stroke="#4a5068" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#creux)"/>
+<text x="978.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#5a6078" text-anchor="middle">module joueur</text>
+<rect x="846" y="226" width="264" height="78" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="978.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.in.web</text>
+<text x="978.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">GET /api/v1/joueur/enquetes/{id}</text>
+<text x="978.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">POST …/{id}/filtrages</text>
+<rect x="846" y="336" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="978.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">application</text>
+<text x="978.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">ports et services, sans Spring</text>
+<rect x="880" y="430" width="230" height="78" rx="5" fill="#fff1cc" stroke="#4a5068" stroke-width="1.2"/>
+<text x="995.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">domain (Java pur)</text>
+<text x="995.0" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">Retour arrière</text>
+<text x="995.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">dénombrement des scénarios</text>
+<polyline points="978.0,304 978.0,334" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<polyline points="995.0,398 995.0,428" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="846" y="540" width="264" height="62" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="978.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">adapter.out.persistence</text>
+<text x="978.0" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">JPA</text>
+<polyline points="863,540 863,400" fill="none" stroke="#4a5068" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#creux)"/>
+<rect x="10" y="656" width="1120" height="100" rx="10" fill="#fdecec" stroke="#efc1c1" stroke-width="1.2"/>
+<text x="570.0" y="745" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">Base de données — PostgreSQL 17 (H2 pour les tests et la démo sans Docker), schéma versionné par Flyway</text>
+<rect x="30" y="668" width="264" height="54" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="162.0" y="691.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">generation_*</text>
+<text x="162.0" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">migration V2</text>
+<polyline points="162.0,602 162.0,666" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="574" y="668" width="264" height="54" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="706.0" y="691.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">batiment, connexion</text>
+<text x="706.0" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">migration V4</text>
+<polyline points="706.0,602 706.0,666" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<rect x="846" y="668" width="264" height="54" rx="5" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="978.0" y="691.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1b1f2e" text-anchor="middle">joueur_*</text>
+<text x="978.0" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="middle">migration V5</text>
+<polyline points="978.0,602 978.0,666" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<polyline points="30,775 85,775" fill="none" stroke="#4a5068" stroke-width="1.4" marker-end="url(#plein)"/>
+<text x="96" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="start">appelle / dépend de</text>
+<polyline points="300,775 355,775" fill="none" stroke="#4a5068" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#creux)"/>
+<text x="366" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#1b1f2e" text-anchor="start">implémente un port de sortie</text>
+<text x="1120" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#5a6078" text-anchor="end">Dépendances vers le domaine, vérifiées à chaque build par ArchUnit.</text>
+</svg>
