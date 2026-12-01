@@ -736,20 +736,20 @@ Conformément au protocole du projet (section 07 du dossier), la répartition en
 | **Haut niveau** | Conception | 25 % | 30 % | Conforme : choix du modèle unifié en clauses, séparation des responsabilités service/solveur et contrat REST arbitrés par l'auteur. |
 | **Haut niveau** | Spécification | 30 % | 40 % | Conforme : fiche rédigée et corrigée itérativement avec déroulés manuels. |
 | **Haut niveau** | Algorithmique | 30 % | 30 % | Conforme : pré-indexation par profondeur, élagage anticipé et invariants maîtrisés et vérifiés à la main. |
-| **Haut niveau** | Validation | 25 % | 30 % | Conforme : cas chiffrés calculés à la main, oracle indépendant sans appel au domaine et cassages volontaires exécutés. |
+| **Haut niveau** | Validation | **25 %** | 20 % | **Dépassement** (+5 points) : cas chiffrés calculés à la main, oracle indépendant sans appel au domaine et cassages volontaires exécutés. |
 | **Bas niveau** | Code | **85 %** | 70 % | **Dépassement assumé** : premier jet du domaine hors solveur (428 lignes), persistance JPA/Spring (369 lignes), SQL V5/démo (122 lignes), API REST et composant Angular générés avec l'IA pour livrer la feature complète de bout en bout dans le délai de `v0.1.0`. L'ensemble du code a été relu et compris. |
-| **Bas niveau** | Tests | **80 %** | 70 % | **Dépassement assumé** : structure des suites JUnit, MockMvc et Vitest assistée par l'IA, avec calcul manuel des oracles et vérification par cassages volontaires. |
-| **Bas niveau** | CI/CD | 0 % | 70 % | Conforme : utilisation de la chaîne existante. |
+| **Bas niveau** | Tests | **80 %** | 60 % | **Dépassement assumé** : structure des suites JUnit, MockMvc et Vitest assistée par l'IA, avec calcul manuel des oracles et vérification par cassages volontaires. |
+| **Bas niveau** | CI/CD | 0 % | 80 % | Conforme : utilisation de la chaîne existante. |
 | **Bas niveau** | Rédaction | 45 % | 70 % | Conforme : mise en forme et relecture critique. |
 | **Bas niveau** | Débogage | 30 % | 70 % | Conforme : diagnostic de la cascade SQL V5, isolation H2 des profils de test et alignement des DTO. |
 
 ### Araignée part IA / part humaine
 
-**[À INSÉRER : araignée de F4]**
+![Part IA par compétence : F4 Filtrage d'hypothèses](part-ia/f4-filtrage-hypotheses.svg){ width=100% }
 
 ### Diagramme de classe
 
-**[À INSÉRER : diagramme de classe de F4]**
+![Diagramme de classe du module Filtrage d'hypothèses (F4)](outils/f4-diagramme-classe.svg){ width=100% }
 
 # Architecture
 
