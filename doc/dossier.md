@@ -430,12 +430,22 @@ Suite de l'exemple : `Lieu = {imprimante, serveur}`. Le retour arrière choisit 
 
 ### Limites connues
 
-- Seules des contraintes binaires (entre deux variables) et des exclusions (sur une variable) sont gérées.
-- Le comptage s'arrête à 2 : on distingue « 0 », « 1 » et « plusieurs », pas le nombre exact.
-- Pas de persistance : les enquêtes ne sont pas sauvegardées.
-- L'écran utilise une enquête fixe, sans formulaire de saisie.
-- Pas encore branché sur le générateur d'affaires (F1) ni sur le filtrage d'hypothèses (F4) : l'intégration est prévue en v0.2.0.
-- Pistes : formulaire de saisie des indices, explication de chaque déduction à partir de la description des contraintes (v1.0.0), évaluation de la difficulté (v0.2.0), comptage exact des solutions.
+- 
+### Limites connues
+
+- Les indices générés utilisent actuellement uniquement
+  l'opérateur `DIFFERENT`.
+- Le nombre d'indices générés n'est pas encore optimisé.
+  La recherche d'un ensemble minimal d'indices garantissant
+  une solution unique est prévue pour la v0.2.0.
+- La difficulté des enquêtes n'est pas encore paramétrable.
+  La génération à difficulté cible est prévue pour la v1.0.0.
+- Le module de génération possède son propre vérificateur
+  d'unicité. Son intégration avec le moteur de déduction
+  de la F2 est prévue pour la v0.2.0.
+- Le temps de calcul peut augmenter avec la taille des
+  domaines en raison de la complexité exponentielle
+  du backtracking dans le pire des cas.
 
 ### Tests
 
