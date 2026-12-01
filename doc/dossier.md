@@ -398,6 +398,27 @@ parties pouvant être améliorées.
 
 ![Diagramme de classe du module Affaire tirée sous contraintes (F1)](outils/f1-diagramme-classe.jpeg)
 
+
+Le diagramme de classes présente l'organisation du module
+de génération selon une architecture hexagonale.
+
+- Le domaine contient les entités métier, les contraintes
+  et les algorithmes de génération.
+- La classe `GenerateurAffaire` recherche une solution
+  respectant les contraintes par backtracking.
+- La classe `GenerateurIndices` construit les indices
+  compatibles avec la solution.
+- La classe `VerificateurUnicite` vérifie que l'enquête
+  possède exactement une solution.
+- La classe `GenerateurEnquete` coordonne les différentes
+  étapes de la génération.
+- Les ports et les adaptateurs permettent de séparer
+  la logique métier de la persistance et de l'API REST.
+
+Cette séparation facilite les tests unitaires, la maintenance
+et les évolutions prévues dans les prochaines versions.
+
+
 ## F2 : Moteur de déduction (v0.1.0)
 
 Cette feature a été réalisée par Rafael RODRIGUES.
