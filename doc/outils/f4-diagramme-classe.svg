@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1285" width="1200" height="1285">
+<title>Diagramme de classe du module joueur (F4)</title>
+<defs>
+<marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L10,5 L0,10" fill="none" stroke="#4a5068" stroke-width="1.4"/></marker>
+<marker id="triangle" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L11,6 L0,12 Z" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/></marker>
+<marker id="losange" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="14" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,5 L8,0 L16,5 L8,10 Z" fill="#4a5068"/></marker>
+</defs>
+<rect width="1200" height="1285" fill="#ffffff"/>
+<rect x="8" y="8" width="1184" height="165" rx="8" fill="#f1eefc"/>
+<text x="1178" y="28" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#5a6078" text-anchor="end">adapter.in.web</text>
+<rect x="8" y="192" width="1184" height="270" rx="8" fill="#e9f6ef"/>
+<text x="1178" y="212" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#5a6078" text-anchor="end">application (ports et services, sans Spring)</text>
+<rect x="8" y="472" width="1184" height="562" rx="8" fill="#fff6e0"/>
+<text x="1178" y="492" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#5a6078" text-anchor="end">domain (Java pur)</text>
+<rect x="8" y="1044" width="1184" height="185" rx="8" fill="#f1eefc"/>
+<text x="1178" y="1064" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#5a6078" text-anchor="end">adapter.out.persistence</text>
+<rect x="30" y="45" width="305" height="97" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="182.5" y="59" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«RestControllerAdvice»</text>
+<text x="182.5" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">JoueurExceptionHandler</text>
+<line x1="30" y1="83" x2="335" y2="83" stroke="#4a5068" stroke-width="0.8"/>
+<text x="38" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">enqueteIntrouvable(e) : ProblemDetail  404</text>
+<text x="38" y="117" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">requeteInvalide(e) : ProblemDetail  400</text>
+<text x="38" y="134" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">erreurInterne(e) : ProblemDetail  500</text>
+<rect x="420" y="45" width="330" height="80" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="585.0" y="59" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«RestController»</text>
+<text x="585.0" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">JoueurController</text>
+<line x1="420" y1="83" x2="750" y2="83" stroke="#4a5068" stroke-width="0.8"/>
+<text x="428" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ consulter(id) : EnqueteDto  (GET)</text>
+<text x="428" y="117" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ filtrer(id, requete) : FiltrageReponse  (POST)</text>
+<rect x="850" y="45" width="320" height="97" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="1010.0" y="59" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«record»</text>
+<text x="1010.0" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">DTO web</text>
+<line x1="850" y1="83" x2="1170" y2="83" stroke="#4a5068" stroke-width="0.8"/>
+<text x="858" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">EnqueteDto (id, titre, variables, indices)</text>
+<text x="858" y="117" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">FiltrageRequete (indicesActifsIds, hypothese)</text>
+<text x="858" y="134" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">FiltrageReponse (total, noeuds, comptages)</text>
+<rect x="355" y="245" width="300" height="63" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="505.0" y="259" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«interface»</text>
+<text x="505.0" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">ConsulterEnqueteUseCase</text>
+<line x1="355" y1="283" x2="655" y2="283" stroke="#4a5068" stroke-width="0.8"/>
+<text x="363" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ consulter(enqueteId) : EnqueteFiltrage</text>
+<rect x="690" y="245" width="484" height="63" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="932.0" y="259" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«interface»</text>
+<text x="932.0" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">FiltrerHypothesesUseCase</text>
+<line x1="690" y1="283" x2="1174" y2="283" stroke="#4a5068" stroke-width="0.8"/>
+<text x="698" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ filtrer(enqueteId, indicesActifsIds, hypothese) : ResultatFiltrage</text>
+<rect x="30" y="345" width="312" height="63" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="186.0" y="359" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«interface»</text>
+<text x="186.0" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">EnqueteRepositoryPort</text>
+<line x1="30" y1="383" x2="342" y2="383" stroke="#4a5068" stroke-width="0.8"/>
+<text x="38" y="400" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ trouverParId(id) : Optional&lt;EnqueteFiltrage&gt;</text>
+<rect x="372" y="345" width="270" height="49" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="507.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">ConsultationEnqueteService</text>
+<line x1="372" y1="369" x2="642" y2="369" stroke="#4a5068" stroke-width="0.8"/>
+<text x="380" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- enquetes : EnqueteRepositoryPort</text>
+<rect x="690" y="345" width="270" height="66" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="825.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">FiltrageHypothesesService</text>
+<line x1="690" y1="369" x2="960" y2="369" stroke="#4a5068" stroke-width="0.8"/>
+<text x="698" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- enquetes : EnqueteRepositoryPort</text>
+<text x="698" y="403" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- solveur : SolveurFiltrageBacktracking</text>
+<rect x="978" y="345" width="200" height="40" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="1078.0" y="359" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«exception»</text>
+<text x="1078.0" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">EnqueteIntrouvableException</text>
+<rect x="110" y="505" width="370" height="106" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="295.0" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">EnqueteFiltrage</text>
+<line x1="110" y1="529" x2="480" y2="529" stroke="#4a5068" stroke-width="0.8"/>
+<text x="118" y="546" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- id : long</text>
+<text x="118" y="563" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- titre : String</text>
+<line x1="110" y1="569" x2="480" y2="569" stroke="#4a5068" stroke-width="0.8"/>
+<text x="118" y="586" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ contraintesActives(ids) : List&lt;ContrainteLogique&gt;</text>
+<text x="118" y="603" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ verifierCoherence(clause)</text>
+<rect x="690" y="505" width="484" height="100" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="932.0" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">SolveurFiltrageBacktracking</text>
+<line x1="690" y1="529" x2="1174" y2="529" stroke="#4a5068" stroke-width="0.8"/>
+<text x="698" y="546" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ filtrer(enquete, clausesActives, hypothese) : ResultatFiltrage</text>
+<text x="698" y="563" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- fusionnerEtValiderClauses(...)</text>
+<text x="698" y="580" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- indexerParProfondeur(variables, clauses)</text>
+<text x="698" y="597" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- initialiserCompteurs(variables)</text>
+<rect x="110" y="645" width="230" height="89" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="225.0" y="662" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">VariableEnquete</text>
+<line x1="110" y1="669" x2="340" y2="669" stroke="#4a5068" stroke-width="0.8"/>
+<text x="118" y="686" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- id : VariableId</text>
+<text x="118" y="703" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- domaine : List&lt;ValeurId&gt;</text>
+<line x1="110" y1="709" x2="340" y2="709" stroke="#4a5068" stroke-width="0.8"/>
+<text x="118" y="726" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ contient(valeur) : boolean</text>
+<rect x="400" y="645" width="230" height="66" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="515.0" y="662" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">IndiceEnquete</text>
+<line x1="400" y1="669" x2="630" y2="669" stroke="#4a5068" stroke-width="0.8"/>
+<text x="408" y="686" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- id : long</text>
+<text x="408" y="703" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- libelle : String</text>
+<rect x="680" y="645" width="285" height="137" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="822.5" y="659" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«classe imbriquée privée»</text>
+<text x="822.5" y="676" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">Exploration</text>
+<line x1="680" y1="683" x2="965" y2="683" stroke="#4a5068" stroke-width="0.8"/>
+<text x="688" y="700" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- totalSolutions : long</text>
+<text x="688" y="717" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- noeudsVisites : long</text>
+<line x1="680" y1="723" x2="965" y2="723" stroke="#4a5068" stroke-width="0.8"/>
+<text x="688" y="740" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- explorer(profondeur)</text>
+<text x="688" y="757" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- enregistrerSolution()</text>
+<text x="688" y="774" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- sontToutesSatisfaites(clauses)</text>
+<rect x="990" y="660" width="188" height="40" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="1084.0" y="674" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«exception»</text>
+<text x="1084.0" y="691" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">EnqueteInvalideException</text>
+<rect x="400" y="755" width="230" height="72" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="515.0" y="772" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">ContrainteLogique</text>
+<line x1="400" y1="779" x2="630" y2="779" stroke="#4a5068" stroke-width="0.8"/>
+<text x="408" y="796" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- litteraux : List&lt;Litteral&gt;</text>
+<line x1="400" y1="802" x2="630" y2="802" stroke="#4a5068" stroke-width="0.8"/>
+<text x="408" y="819" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ variables() : Set&lt;VariableId&gt;</text>
+<rect x="680" y="808" width="285" height="89" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="822.5" y="825" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">HypotheseJoueur</text>
+<line x1="680" y1="832" x2="965" y2="832" stroke="#4a5068" stroke-width="0.8"/>
+<text x="688" y="849" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- valeursFixees : Map&lt;VariableId,ValeurId&gt;</text>
+<line x1="680" y1="855" x2="965" y2="855" stroke="#4a5068" stroke-width="0.8"/>
+<text x="688" y="872" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ aucune() : HypotheseJoueur</text>
+<text x="688" y="889" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ enClauses() : List&lt;ContrainteLogique&gt;</text>
+<rect x="110" y="895" width="110" height="49" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="165.0" y="912" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">VariableId</text>
+<line x1="110" y1="919" x2="220" y2="919" stroke="#4a5068" stroke-width="0.8"/>
+<text x="118" y="936" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- code : String</text>
+<rect x="240" y="895" width="110" height="49" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="295.0" y="912" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">ValeurId</text>
+<line x1="240" y1="919" x2="350" y2="919" stroke="#4a5068" stroke-width="0.8"/>
+<text x="248" y="936" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- code : String</text>
+<rect x="400" y="895" width="260" height="106" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="530.0" y="912" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">Litteral</text>
+<line x1="400" y1="919" x2="660" y2="919" stroke="#4a5068" stroke-width="0.8"/>
+<text x="408" y="936" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- variable : VariableId</text>
+<text x="408" y="953" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- valeur : ValeurId</text>
+<text x="408" y="970" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- positif : boolean</text>
+<line x1="400" y1="976" x2="660" y2="976" stroke="#4a5068" stroke-width="0.8"/>
+<text x="408" y="993" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ estVrai(valeurAssignee) : boolean</text>
+<rect x="720" y="922" width="425" height="97" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="932.5" y="936" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«record»</text>
+<text x="932.5" y="953" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">ResultatFiltrage</text>
+<line x1="720" y1="960" x2="1145" y2="960" stroke="#4a5068" stroke-width="0.8"/>
+<text x="728" y="977" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- totalScenariosCompatibles : long</text>
+<text x="728" y="994" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- noeudsVisites : long</text>
+<text x="728" y="1011" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- comptageParVariable : Map&lt;VariableId, Map&lt;ValeurId, Long&gt;&gt;</text>
+<rect x="30" y="1080" width="330" height="97" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="195.0" y="1094" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«Component»</text>
+<text x="195.0" y="1111" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">EnquetePersistenceAdapter</text>
+<line x1="30" y1="1118" x2="360" y2="1118" stroke="#4a5068" stroke-width="0.8"/>
+<text x="38" y="1135" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">+ trouverParId(id) : Optional&lt;EnqueteFiltrage&gt;</text>
+<text x="38" y="1152" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- charger(enquete) : EnqueteFiltrage</text>
+<text x="38" y="1169" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">- chargerIndices(...) : List&lt;IndiceEnquete&gt;</text>
+<rect x="440" y="1072" width="310" height="131" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="595.0" y="1086" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«interface»</text>
+<text x="595.0" y="1103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">Dépôts Spring Data</text>
+<line x1="440" y1="1110" x2="750" y2="1110" stroke="#4a5068" stroke-width="0.8"/>
+<text x="448" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">EnqueteJpaRepository</text>
+<text x="448" y="1144" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">VariableJpaRepository</text>
+<text x="448" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">ValeurDomaineJpaRepository</text>
+<text x="448" y="1178" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">IndiceJpaRepository</text>
+<text x="448" y="1195" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">LitteralJpaRepository</text>
+<rect x="830" y="1072" width="340" height="131" fill="#ffffff" stroke="#4a5068" stroke-width="1.2"/>
+<text x="1000.0" y="1086" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#5a6078" text-anchor="middle">«Entity»</text>
+<text x="1000.0" y="1103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" font-style="normal" fill="#1b1f2e" text-anchor="middle">Entités JPA (tables joueur_*)</text>
+<line x1="830" y1="1110" x2="1170" y2="1110" stroke="#4a5068" stroke-width="0.8"/>
+<text x="838" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">EnqueteJpa</text>
+<text x="838" y="1144" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">VariableJpa</text>
+<text x="838" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">ValeurDomaineJpa</text>
+<text x="838" y="1178" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">IndiceJpa</text>
+<text x="838" y="1195" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">LitteralJpa</text>
+<polyline points="750,88 848,88" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<polyline points="505,131 505,243" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="690,131 690,183 900,183 900,243" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="505,345 505,315" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<polyline points="825,345 825,315" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<polyline points="372,378 344,378" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="720,411 720,447 250,447 250,415" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="860,411 860,503" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<text x="868" y="468" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">délègue</text>
+<polyline points="60,1080 60,415" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<text x="66" y="1062" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">implémente</text>
+<polyline points="690,540 482,540" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<text x="560" y="533" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">parcourt</text>
+<polyline points="790,603 790,643" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<text x="798" y="628" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">crée</text>
+<polyline points="975,603 975,920" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<text x="981" y="770" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">produit</text>
+<polyline points="200,615 200,643" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="208" y="632" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">1..*</text>
+<polyline points="440,615 440,643" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="448" y="632" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">0..*</text>
+<polyline points="515,717 515,753" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="523" y="740" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">1</text>
+<polyline points="515,833 515,893" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="523" y="870" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">1..*</text>
+<polyline points="680,840 632,810" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<text x="590" y="862" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">convertie en</text>
+<polyline points="165,740 165,893" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<text x="172" y="820" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">1</text>
+<polyline points="295,740 295,893" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="302" y="820" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="italic" fill="#333a52" text-anchor="start">1..*</text>
+<polyline points="400,920 352,920" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="400,985 165,985 165,950" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="360,1130 438,1130" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="750,1130 828,1130" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<polyline points="30,1258 85,1258" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#triangle)"/>
+<text x="96" y="1262" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">implémente</text>
+<polyline points="280,1258 335,1258" fill="none" stroke="#4a5068" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+<text x="346" y="1262" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">dépend de</text>
+<polyline points="530,1258 585,1258" fill="none" stroke="#4a5068" stroke-width="1.2" marker-end="url(#fleche)"/>
+<text x="596" y="1262" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">utilise / référence</text>
+<polyline points="780,1258 835,1258" fill="none" stroke="#4a5068" stroke-width="1.2" marker-start="url(#losange)" marker-end="url(#fleche)"/>
+<text x="846" y="1262" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#1b1f2e" text-anchor="start">composition</text>
+</svg>
