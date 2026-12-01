@@ -268,6 +268,26 @@ les affectations partielles incompatibles.
   permettant de générer une enquête et d'afficher ses données
   et ses indices.
 
+
+
+### Critères d'acceptation
+
+- Le joueur peut générer une nouvelle enquête à la demande.
+- La solution respecte toutes les contraintes métier.
+- Les indices générés sont compatibles avec la solution.
+- Chaque enquête possède exactement une solution.
+- L'enquête générée est enregistrée en base de données
+  et peut être consultée ultérieurement.
+- La solution secrète n'est pas exposée par l'API REST.
+- Une erreur est retournée lorsqu'aucune solution valide
+  ne peut être générée.
+- Une génération utilisant les mêmes données et la même
+  graine permet de reproduire la même affaire.
+
+Ces critères sont vérifiés par les tests unitaires,
+les tests de persistance et les tests de l'API REST.
+
+
 ### Tests
 
 | Classe de test | Nombre |
@@ -428,7 +448,7 @@ Suite de l'exemple : `Lieu = {imprimante, serveur}`. Le retour arrière choisit 
 - **API** : `POST /api/v1/deduction/resoudre` : 200 (résultat), 400 (variable ou type d'indice inconnu), 422 (indices contradictoires, aucune solution).
 - **Front** : écran Angular avec un bouton « Résoudre l'enquête » qui affiche le nombre de solutions et les valeurs encore possibles par variable.
 
-### Limites connues
+
 
 - 
 ### Limites connues
