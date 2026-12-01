@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="650" viewBox="0 0 1440 650" font-family="Arial, sans-serif">
+<rect width="1440" height="650" fill="white"/>
+<path d="M 365 105 A 232 232 0 0 0 365 569 Z" fill="#eaf6f0"/>
+<path d="M 365 105 A 232 232 0 0 1 365 569 Z" fill="#f2effc"/>
+<polygon points="348.00,284.69 382.00,284.69 409.50,304.67 420.00,337.00 409.50,369.33 382.00,389.31 348.00,389.31 320.50,369.33 310.00,337.00 320.50,304.67" fill="none" stroke="#dce0e8" stroke-width="1.5"/>
+<text x="372" y="287.0" font-size="13" fill="#8891a5" text-anchor="start" font-weight="normal">25</text>
+<polygon points="331.01,232.38 398.99,232.38 453.99,272.34 475.00,337.00 453.99,401.66 398.99,441.62 331.01,441.62 276.01,401.66 255.00,337.00 276.01,272.34" fill="none" stroke="#dce0e8" stroke-width="1.5"/>
+<text x="372" y="232.0" font-size="13" fill="#8891a5" text-anchor="start" font-weight="normal">50</text>
+<polygon points="314.01,180.08 415.99,180.08 498.49,240.02 530.00,337.00 498.49,433.98 415.99,493.92 314.01,493.92 231.51,433.98 200.00,337.00 231.51,240.02" fill="none" stroke="#dce0e8" stroke-width="1.5"/>
+<text x="372" y="177.0" font-size="13" fill="#8891a5" text-anchor="start" font-weight="normal">75</text>
+<polygon points="297.02,127.77 432.98,127.77 542.98,207.69 585.00,337.00 542.98,466.31 432.98,546.23 297.02,546.23 187.02,466.31 145.00,337.00 187.02,207.69" fill="none" stroke="#dce0e8" stroke-width="1.5"/>
+<text x="372" y="122.0" font-size="13" fill="#8891a5" text-anchor="start" font-weight="normal">100</text>
+<line x1="365" y1="337" x2="297.01626123751157" y2="127.7675664150662" stroke="#dce0e8"/>
+<text x="284.09935087263875" y="93.01340403392877" font-size="17" fill="#222938" text-anchor="end" font-weight="bold">Idéation</text>
+<line x1="365" y1="337" x2="432.98373876248843" y2="127.76756641506623" stroke="#dce0e8"/>
+<text x="445.90064912736125" y="93.0134040339288" font-size="17" fill="#222938" text-anchor="start" font-weight="bold">Débogage</text>
+<line x1="365" y1="337" x2="542.9837387624884" y2="207.6872444956559" stroke="#dce0e8"/>
+<text x="576.8006491273612" y="188.11782094983053" font-size="17" fill="#222938" text-anchor="start" font-weight="bold">Rédaction</text>
+<line x1="365" y1="337" x2="585.0" y2="337.0" stroke="#dce0e8"/>
+<text x="626.8" y="342.0" font-size="17" fill="#222938" text-anchor="start" font-weight="bold">CI/CD</text>
+<line x1="365" y1="337" x2="542.9837387624884" y2="466.31275550434407" stroke="#dce0e8"/>
+<text x="576.8006491273612" y="495.8821790501695" font-size="17" fill="#222938" text-anchor="start" font-weight="bold">Tests</text>
+<line x1="365" y1="337" x2="432.98373876248843" y2="546.2324335849338" stroke="#dce0e8"/>
+<text x="445.90064912736125" y="590.9865959660713" font-size="17" fill="#222938" text-anchor="start" font-weight="bold">Code</text>
+<line x1="365" y1="337" x2="297.01626123751157" y2="546.2324335849338" stroke="#dce0e8"/>
+<text x="284.09935087263875" y="590.9865959660713" font-size="17" fill="#222938" text-anchor="end" font-weight="bold">Validation</text>
+<line x1="365" y1="337" x2="187.01626123751157" y2="466.3127555043441" stroke="#dce0e8"/>
+<text x="153.19935087263877" y="495.8821790501695" font-size="17" fill="#222938" text-anchor="end" font-weight="bold">Algorithmique</text>
+<line x1="365" y1="337" x2="145.0" y2="337.0" stroke="#dce0e8"/>
+<text x="103.19999999999999" y="342.00000000000006" font-size="17" fill="#222938" text-anchor="end" font-weight="bold">Spécification</text>
+<line x1="365" y1="337" x2="187.01626123751154" y2="207.68724449565593" stroke="#dce0e8"/>
+<text x="153.19935087263872" y="188.11782094983056" font-size="17" fill="#222938" text-anchor="end" font-weight="bold">Conception</text>
+<line x1="365" y1="78" x2="365" y2="596" stroke="#929caf" stroke-dasharray="5 5"/>
+<text x="347" y="62" font-size="16" fill="#19966d" text-anchor="end" font-weight="bold">HAUT NIVEAU</text>
+<text x="383" y="62" font-size="16" fill="#6550dc" text-anchor="start" font-weight="bold">BAS NIVEAU</text>
+<polygon points="344.60,274.23 412.59,190.54 489.59,246.48 541.00,337.00 471.79,414.59 412.59,483.46 351.40,378.85 311.60,375.79 277.00,337.00 311.60,298.21" fill="none" stroke="#19966d" stroke-width="3" stroke-dasharray="8 6"/>
+<polygon points="351.40,295.15 412.59,190.54 480.69,252.95 365.00,337.00 453.99,401.66 412.59,483.46 351.40,378.85 329.40,362.86 277.00,337.00 311.60,298.21" fill="#6045d5" fill-opacity=".20" stroke="#6045d5" stroke-width="3"/>
+<circle cx="351.40325224750234" cy="295.15351328301324" r="4.5" fill="#6045d5"/>
+<circle cx="412.5886171337419" cy="190.53729649054637" r="4.5" fill="#6045d5"/>
+<circle cx="480.6894301956175" cy="252.94670892217636" r="4.5" fill="#6045d5"/>
+<circle cx="365.0" cy="337.0" r="4.5" fill="#6045d5"/>
+<circle cx="453.9918693812442" cy="401.65637775217203" r="4.5" fill="#6045d5"/>
+<circle cx="412.5886171337419" cy="483.4627035094536" r="4.5" fill="#6045d5"/>
+<circle cx="351.40325224750234" cy="378.84648671698676" r="4.5" fill="#6045d5"/>
+<circle cx="329.40325224750234" cy="362.8625511008688" r="4.5" fill="#6045d5"/>
+<circle cx="277.0" cy="337.0" r="4.5" fill="#6045d5"/>
+<circle cx="311.60487837125345" cy="298.2061733486968" r="4.5" fill="#6045d5"/>
+<text x="765" y="67" font-size="26" fill="#222938" text-anchor="start" font-weight="bold">Part IA par compétence — F1</text>
+<rect x="765" y="91" width="35" height="12" fill="#6045d5" opacity=".55"/>
+<text x="810" y="103" font-size="15" fill="#778195" text-anchor="start" font-weight="normal">part IA déclarée</text>
+<line x1="1000" y1="97" x2="1035" y2="97" stroke="#19966d" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="1045" y="103" font-size="15" fill="#778195" text-anchor="start" font-weight="normal">plafond autorisé</text>
+<text x="765" y="150" font-size="19" fill="#19966d" text-anchor="start" font-weight="bold">Haut niveau : IA 26 % en moyenne (plafond 30 %)</text>
+<text x="765" y="186" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Idéation</text>
+<rect x="955" y="174" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="174" width="70.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1060.0" y1="167" x2="1060.0" y2="194" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="186" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">20 %</text>
+<text x="765" y="220" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Conception</text>
+<rect x="955" y="208" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="208" width="105.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1060.0" y1="201" x2="1060.0" y2="228" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="220" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">30 %</text>
+<text x="765" y="254" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Spécification</text>
+<rect x="955" y="242" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="242" width="140.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1095.0" y1="235" x2="1095.0" y2="262" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="254" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">40 %</text>
+<text x="765" y="288" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Algorithmique</text>
+<rect x="955" y="276" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="276" width="70.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1060.0" y1="269" x2="1060.0" y2="296" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="288" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">20 %</text>
+<text x="765" y="322" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Validation</text>
+<rect x="955" y="310" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="310" width="70.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1025.0" y1="303" x2="1025.0" y2="330" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="322" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">20 %</text>
+<text x="765" y="375" font-size="19" fill="#6550dc" text-anchor="start" font-weight="bold">Bas niveau : IA 51 % en moyenne (plafond 70 %)</text>
+<text x="765" y="411" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Débogage</text>
+<rect x="955" y="399" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="399" width="245.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1200.0" y1="392" x2="1200.0" y2="419" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="411" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">70 %</text>
+<text x="765" y="445" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Rédaction</text>
+<rect x="955" y="433" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="433" width="227.5" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1200.0" y1="426" x2="1200.0" y2="453" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="445" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">65 %</text>
+<text x="765" y="479" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">CI/CD</text>
+<rect x="955" y="467" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<line x1="1235.0" y1="460" x2="1235.0" y2="487" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="479" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">0 %</text>
+<text x="765" y="513" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Tests</text>
+<rect x="955" y="501" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="501" width="175.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1165.0" y1="494" x2="1165.0" y2="521" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="513" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">50 %</text>
+<text x="765" y="547" font-size="17" fill="#222938" text-anchor="start" font-weight="normal">Code</text>
+<rect x="955" y="535" width="350" height="13" rx="6.5" fill="#d5efdf"/>
+<rect x="955" y="535" width="245.0" height="13" rx="6.5" fill="#6045d5"/>
+<line x1="1200.0" y1="528" x2="1200.0" y2="555" stroke="#19966d" stroke-width="2.5"/>
+<text x="1325" y="547" font-size="17" fill="#6045d5" text-anchor="start" font-weight="bold">70 %</text>
+</svg>
