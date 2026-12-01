@@ -286,6 +286,22 @@ les affectations partielles incompatibles.
   du backtracking dans le pire des cas.
 
 
+### Critères d'acceptation
+
+- Le joueur peut générer une nouvelle enquête à la demande.
+- La solution respecte toutes les contraintes métier.
+- Les indices générés sont compatibles avec la solution.
+- Chaque enquête possède exactement une solution.
+- L'enquête générée est enregistrée en base de données
+  et peut être consultée ultérieurement.
+- La solution secrète n'est pas exposée par l'API REST.
+- Une erreur est retournée lorsqu'aucune solution valide
+  ne peut être générée.
+- Une génération utilisant les mêmes données et la même
+  graine permet de reproduire la même affaire.
+
+
+
 ### Tests
 
 | Classe de test | Nombre |
