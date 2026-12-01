@@ -317,7 +317,7 @@ Le taux de couverture reste à mesurer.
 
 ### Diagramme de classe
 
-![Diagramme de classe du module Affaire tirée sous contraintes (F1)](outils/F1-diagramme-classes.pdf)
+![Diagramme de classe du module Affaire tirée sous contraintes (F1)](outils/f1-diagramme-classe.jpeg)
 
 ## F2 : Moteur de déduction (v0.1.0)
 
