@@ -5,8 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/cluedo-m1/cluedo?include_prereleases)](https://github.com/cluedo-m1/cluedo/releases)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![codecov](https://codecov.io/github/cluedo-m1/cluedo/graph/badge.svg?token=81ULHICD64)](https://codecov.io/github/cluedo-m1/cluedo)
-[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=cluedo-m1_cluedo&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=cluedo-m1_cluedo)
-
+[![Quality gate](https://sonarcloud.io/api/project_badges/quality_gate?project=cluedo-m1_cluedo)](https://sonarcloud.io/summary/new_code?id=cluedo-m1_cluedo)
 
 PROCTOR est un jeu d'enquête de déduction sur un campus universitaire fictif : le joueur endosse le rôle du surveillant d'examen et doit démasquer l'auteur d'un incident (par exemple la fuite d'un sujet d'examen). Le jeu génère des affaires à solution unique, règle leur difficulté et explique chaque déduction. Projet M1 MIAGE Apprentissage (Paris Nanterre).
 
