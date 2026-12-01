@@ -372,6 +372,24 @@ des services applicatifs, actuellement de 77 %.
 | Rédaction | 65 % | 70 % |
 | Débogage | 70 % | 70 % |
 
+
+
+L'intelligence artificielle a été utilisée comme outil
+d'assistance pendant le développement de cette feature.
+
+Pour la partie algorithmique, j'ai étudié le fonctionnement
+du CSP et du backtracking afin de comprendre la recherche
+d'une solution et la vérification de son unicité.
+
+L'IA m'a principalement accompagné dans l'implémentation
+du code, la résolution des erreurs, l'identification des
+cas de test.
+
+J'ai exécuté les tests et analysé le rapport JaCoCo afin
+de vérifier la couverture du code et d'identifier les
+parties pouvant être améliorées.
+
+
 ### Araignée part IA / part humaine
 
 ![Part IA par compétence : F1 Affaire sous contrainte](part-ia/f1-affaire-sous-contrainte.svg)
