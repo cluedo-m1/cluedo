@@ -1,4 +1,4 @@
-# Cluedo
+# PROCTOR
 
 <!-- Remplacer cluedo-m1/cluedo et cluedo-m1_cluedo une fois le dépôt créé -->
 [![CI](https://github.com/cluedo-m1/cluedo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cluedo-m1/cluedo/actions/workflows/ci.yml)
@@ -7,7 +7,7 @@
 [![codecov](https://codecov.io/gh/cluedo-m1/cluedo/graph/badge.svg)](https://codecov.io/gh/cluedo-m1/cluedo)
 [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=cluedo-m1_cluedo&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=cluedo-m1_cluedo)
 
-Cluedo : jeu d'enquête sur un campus universitaire fictif, qui génère des affaires à solution unique, règle leur difficulté et explique chaque déduction. Projet M1 MIAGE Apprentissage. **Page de projet : https://cluedo-m1.github.io/cluedo/** · Le dossier de projet est dans [`doc/dossier.md`](doc/dossier.md), les règles de travail avec l'IA dans [`CLAUDE.md`](CLAUDE.md).
+PROCTOR : jeu d'enquête sur un campus universitaire fictif, qui génère des affaires à solution unique, règle leur difficulté et explique chaque déduction. Projet M1 MIAGE Apprentissage. **Page de projet : https://cluedo-m1.github.io/cluedo/** · Le dossier de projet est dans [`doc/dossier.md`](doc/dossier.md), les règles de travail avec l'IA dans [`CLAUDE.md`](CLAUDE.md).
 
 ## Démarrage (dépôt modèle)
 
