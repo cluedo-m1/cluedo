@@ -1,0 +1,336 @@
+2026.12.06 17:44:52 INFO  Started: Metals version 1.6.9 in folders '/home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo' for client Visual Studio Code 1.149.0.[0m
+2026.12.06 17:44:52 INFO  Memory monitor started[0m
+2026.12.06 17:44:53 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.06 17:44:54 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:44:58 INFO  restarted 1 presentation compiler[0m
+2026.12.06 17:45:44 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:44 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:45 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:46 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:46 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:46 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:47 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java[0m
+2026.12.06 17:45:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:48 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:45:48 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:46:18 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:50:30 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:50:30 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:11 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:11 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:52:11 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:11 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:18 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:52:18 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:26 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:26 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:52:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:08 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:08 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:08 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:08 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:09 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:09 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:10 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:59:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:12 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:12 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:12 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:13 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 5:59:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: Range [-1, 1663) out of bounds for length 1666
+java.lang.StringIndexOutOfBoundsException: Range [-1, 1663) out of bounds for length 1666
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)
+	at java.base/java.lang.String.substring(String.java:2823)
+	at scala.meta.internal.pc.JavaMetalsGlobal.findIndentifierStartAndEnd(JavaMetalsGlobal.scala:87)
+	at scala.meta.internal.pc.JavaMetalsGlobal.isAtIdentifier(JavaMetalsGlobal.scala:137)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.atIdentifier$1(JavaDocumentHighlightProvider.scala:53)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:55)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:25)
+	at scala.meta.internal.pc.JavaPresentationCompiler.documentHighlight(JavaPresentationCompiler.scala:112)
+	at scala.meta.internal.metals.Compilers.$anonfun$documentHighlight$1(Compilers.scala:908)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$4(Compilers.scala:1543)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$3(Compilers.scala:1543)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.Compilers.withPCAndAdjustLsp(Compilers.scala:1535)
+	at scala.meta.internal.metals.Compilers.documentHighlight(Compilers.scala:903)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$documentHighlights$1(MetalsLspService.scala:1030)
+	at scala.meta.internal.metals.CancelTokens$.future(CancelTokens.scala:38)
+	at scala.meta.internal.metals.MetalsLspService.documentHighlights(MetalsLspService.scala:1029)
+	at scala.meta.internal.metals.WorkspaceLspService.documentHighlights(WorkspaceLspService.scala:543)
+	at scala.meta.metals.lsp.DelegatingScalaService.documentHighlights(DelegatingScalaService.scala:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:265)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:195)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:16 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:18 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:59:18 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 5:59:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: Range [-1, 1553) out of bounds for length 1556
+java.lang.StringIndexOutOfBoundsException: Range [-1, 1553) out of bounds for length 1556
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)
+	at java.base/java.lang.String.substring(String.java:2823)
+	at scala.meta.internal.pc.JavaMetalsGlobal.findIndentifierStartAndEnd(JavaMetalsGlobal.scala:87)
+	at scala.meta.internal.pc.JavaMetalsGlobal.isAtIdentifier(JavaMetalsGlobal.scala:137)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.atIdentifier$1(JavaDocumentHighlightProvider.scala:53)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:55)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:25)
+	at scala.meta.internal.pc.JavaPresentationCompiler.documentHighlight(JavaPresentationCompiler.scala:112)
+	at scala.meta.internal.metals.Compilers.$anonfun$documentHighlight$1(Compilers.scala:908)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$4(Compilers.scala:1543)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$3(Compilers.scala:1543)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.Compilers.withPCAndAdjustLsp(Compilers.scala:1535)
+	at scala.meta.internal.metals.Compilers.documentHighlight(Compilers.scala:903)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$documentHighlights$1(MetalsLspService.scala:1030)
+	at scala.meta.internal.metals.CancelTokens$.future(CancelTokens.scala:38)
+	at scala.meta.internal.metals.MetalsLspService.documentHighlights(MetalsLspService.scala:1029)
+	at scala.meta.internal.metals.WorkspaceLspService.documentHighlights(WorkspaceLspService.scala:543)
+	at scala.meta.metals.lsp.DelegatingScalaService.documentHighlights(DelegatingScalaService.scala:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:265)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:195)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:20 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:20 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:20 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:22 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 17:59:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:23 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:23 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:40 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java[0m
+2026.12.06 17:59:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:41 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:43 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java[0m
+2026.12.06 17:59:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 17:59:44 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:13 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:13 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:13 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:13 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:15 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java[0m
+2026.12.06 18:00:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 6:00:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: Range [-1, 1501) out of bounds for length 1504
+java.lang.StringIndexOutOfBoundsException: Range [-1, 1501) out of bounds for length 1504
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)
+	at java.base/java.lang.String.substring(String.java:2823)
+	at scala.meta.internal.pc.JavaMetalsGlobal.findIndentifierStartAndEnd(JavaMetalsGlobal.scala:87)
+	at scala.meta.internal.pc.JavaMetalsGlobal.isAtIdentifier(JavaMetalsGlobal.scala:137)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.atIdentifier$1(JavaDocumentHighlightProvider.scala:53)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:55)
+	at scala.meta.internal.pc.JavaDocumentHighlightProvider.documentHighlight(JavaDocumentHighlightProvider.scala:25)
+	at scala.meta.internal.pc.JavaPresentationCompiler.documentHighlight(JavaPresentationCompiler.scala:112)
+	at scala.meta.internal.metals.Compilers.$anonfun$documentHighlight$1(Compilers.scala:908)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$4(Compilers.scala:1543)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$3(Compilers.scala:1543)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.Compilers.withPCAndAdjustLsp(Compilers.scala:1535)
+	at scala.meta.internal.metals.Compilers.documentHighlight(Compilers.scala:903)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$documentHighlights$1(MetalsLspService.scala:1030)
+	at scala.meta.internal.metals.CancelTokens$.future(CancelTokens.scala:38)
+	at scala.meta.internal.metals.MetalsLspService.documentHighlights(MetalsLspService.scala:1029)
+	at scala.meta.internal.metals.WorkspaceLspService.documentHighlights(WorkspaceLspService.scala:543)
+	at scala.meta.metals.lsp.DelegatingScalaService.documentHighlights(DelegatingScalaService.scala:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:265)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:195)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:23 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 6:00:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: java.lang.StringIndexOutOfBoundsException: Range [-1, 1501) out of bounds for length 1504
+java.util.concurrent.CompletionException: java.lang.StringIndexOutOfBoundsException: Range [-1, 1501) out of bounds for length 1504
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:347)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:708)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2194)
+	at scala.meta.internal.metals.CancelTokens$.$anonfun$future$1(CancelTokens.scala:40)
+	at scala.meta.internal.metals.CancelTokens$.$anonfun$future$1$adapted(CancelTokens.scala:38)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.StringIndexOutOfBoundsException: Range [-1, 1501) out of bounds for length 1504
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)
+	at java.base/java.lang.String.substring(String.java:2823)
+	at scala.meta.internal.pc.JavaMetalsGlobal.findIndentifierStartAndEnd(JavaMetalsGlobal.scala:87)
+	at scala.meta.internal.pc.JavaDefinitionProvider.$anonfun$definitionImpl$5(JavaDefinitionProvider.scala:122)
+	at scala.Option$WithFilter.map(Option.scala:242)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definitionImpl(JavaDefinitionProvider.scala:70)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definitionOffset(JavaDefinitionProvider.scala:53)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definition(JavaDefinitionProvider.scala:31)
+	at scala.meta.internal.pc.JavaPresentationCompiler.definition(JavaPresentationCompiler.scala:98)
+	at scala.meta.internal.metals.Compilers.$anonfun$definition$1(Compilers.scala:1230)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$4(Compilers.scala:1543)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$3(Compilers.scala:1543)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.Compilers.withPCAndAdjustLsp(Compilers.scala:1535)
+	at scala.meta.internal.metals.Compilers.definition(Compilers.scala:1221)
+	at scala.meta.internal.metals.Compilers.definition(Compilers.scala:1182)
+	at scala.meta.internal.metals.DefinitionProvider.fromCompiler$1(DefinitionProvider.scala:97)
+	at scala.meta.internal.metals.DefinitionProvider.$anonfun$definition$10(DefinitionProvider.scala:146)
+	at scala.meta.internal.metals.DefinitionProvider.$anonfun$definition$15(DefinitionProvider.scala:153)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	... 3 more
+
+2026.12.06 18:00:23 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:00:23 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EtapePreuve.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.06 18:03:22 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
