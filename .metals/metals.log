@@ -2189,3 +2189,88 @@ Caused by: java.lang.StringIndexOutOfBoundsException: Range [-1, 716) out of bou
 2026.12.06 19:29:31 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
 2026.12.06 19:29:31 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
 2026.12.06 19:29:31 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:34 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:37 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:31:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2729
+2026.12.06 19:31:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:41 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2743
+2026.12.06 19:31:41 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:31:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:44 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:44 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:45 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:45 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+Dec 06, 2026 7:31:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2755
+2026.12.06 19:31:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2756
+2026.12.06 19:31:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2758
+2026.12.06 19:31:47 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+Dec 06, 2026 7:31:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2761
+2026.12.06 19:31:47 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2764
+2026.12.06 19:31:48 WARN  Running javac-semanticdb failed for file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Output:
+[0m
+2026.12.06 19:31:49 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:49 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:49 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:49 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:49 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:51 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:51 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:52 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:31:52 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:52 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:52 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:52 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:54 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:31:55 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:55 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:55 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:55 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:55 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:56 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:56 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:56 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:31:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2793
+2026.12.06 19:31:56 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:57 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:57 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:59 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:31:59 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:59 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:59 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:31:59 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:32:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2804
+2026.12.06 19:32:00 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:01 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:32:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:03 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:32:04 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.06 19:32:03 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m

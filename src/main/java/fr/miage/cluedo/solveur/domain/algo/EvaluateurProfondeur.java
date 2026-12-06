@@ -44,7 +44,6 @@ public final class EvaluateurProfondeur {
         Map<String, EtapePreuve> etapeDe = new LinkedHashMap<>();
         List<EtapePreuve> etapes = new ArrayList<>();
 
-        // B : création des arcs dans les deux sens
         List<Contrainte> arcs = new ArrayList<>();
 
         for (Contrainte contrainte : contraintes) {
@@ -59,7 +58,6 @@ public final class EvaluateurProfondeur {
             ronde++;
             List<Retrait> aRetirer = new ArrayList<>();
 
-            // C : exclusions appliquées à la première ronde
             if (ronde == 1) {
                 for (Exclusion exclusion : exclusions) {
                     Set<String> domaine = courants.get(exclusion.variable());
@@ -75,7 +73,6 @@ public final class EvaluateurProfondeur {
                 }
             }
 
-            // D : recherche des valeurs sans support
             for (Contrainte arc : arcs) {
                 String nomX = arc.getX().getNom();
                 String nomY = arc.getY().getNom();
@@ -123,13 +120,11 @@ public final class EvaluateurProfondeur {
                 }
             }
 
-            // E : arrêt si aucune valeur ne doit être retirée
             if (aRetirer.isEmpty()) {
                 encore = false;
                 continue;
             }
 
-            // F : application simultanée des retraits
             for (Retrait retrait : aRetirer) {
                 Set<String> domaine = courants.get(retrait.variable());
 
@@ -153,7 +148,6 @@ public final class EvaluateurProfondeur {
 
         int profondeur = ronde - 1;
 
-        // G : vérifier qu'aucun domaine n'est vide
         for (Map.Entry<String, Set<String>> entree : courants.entrySet()) {
             if (entree.getValue().isEmpty()) {
                 throw new EnqueteIncoherenteException(
@@ -162,7 +156,6 @@ public final class EvaluateurProfondeur {
             }
         }
 
-        // H : propagation suffisante si tous les domaines sont réduits à une valeur
         boolean resolue = courants.values().stream()
                 .allMatch(domaine -> domaine.size() == 1);
 
@@ -175,7 +168,6 @@ public final class EvaluateurProfondeur {
             );
         }
 
-        // I : propagation insuffisante, on restaure les domaines réduits
         for (Variable variable : variables) {
             variable.restaurer(courants.get(variable.getNom()));
         }
