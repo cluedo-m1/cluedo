@@ -8,6 +8,7 @@ import java.util.Objects;
  *
  * @param hypothesesNecessaires true si la propagation seule ne conclut pas et qu'il a fallu
  *                              essayer des hypothèses (retour arrière) ; le niveau est alors DIFFICILE
+ * Ces différents commentaires m'ont permis de mieux comprendre les paramètres que l'IA m'a fournit et pouvoir remplir les différents TODO associés a cette classe 
  */
 public record EvaluationDifficulte(int profondeur, NiveauDifficulte niveau,
                                    boolean hypothesesNecessaires, List<EtapePreuve> etapes) {
