@@ -2274,3 +2274,40 @@ WARNING: Unmatched cancel notification for request id 2804
 2026.12.06 19:32:03 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
 2026.12.06 19:32:04 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
 2026.12.06 19:32:03 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:10 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java[0m
+2026.12.06 19:33:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:33:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2828
+2026.12.06 19:33:10 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/config/SolveurConfiguration.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/ResoudreEnqueteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:14 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/ResoudreEnqueteService.java[0m
+Dec 06, 2026 7:33:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2832
+2026.12.06 19:33:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/ResoudreEnqueteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:14 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/ResoudreEnqueteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:15 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java[0m
+2026.12.06 19:33:15 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:17 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:19 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:20 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java[0m
+2026.12.06 19:33:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:33:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2860
+2026.12.06 19:33:21 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:33:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2861
+2026.12.06 19:33:51 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+Dec 06, 2026 7:33:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2858
+2026.12.06 19:33:51 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:51 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.06 19:33:53 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java[0m
+2026.12.06 19:33:53 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java[0m
