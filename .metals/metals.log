@@ -4243,3 +4243,55 @@ WARNING: Unmatched cancel notification for request id 3
 2026.12.07 17:25:57 INFO  time: Imported build in 0.59s[0m
 2026.12.07 17:26:04 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
 2026.12.07 17:26:07 INFO  time: indexed workspace in 9.73s[0m
+2026.12.07 17:29:08 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:29:12 INFO  time: compiled cluedo-back-test in 3.82s[0m
+2026.12.07 17:29:12 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:29:14 INFO  time: compiled cluedo-back-test in 2.07s[0m
+2026.12.07 17:30:04 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:30:07 INFO  time: compiled cluedo-back-test in 3.46s[0m
+Dec 07, 2026 5:30:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 69
+2026.12.07 17:30:41 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:30:44 INFO  time: compiled cluedo-back-test in 3.09s[0m
+2026.12.07 17:31:17 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:31:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 116
+2026.12.07 17:31:21 INFO  Note: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java uses or overrides a deprecated API.[0m
+2026.12.07 17:31:21 INFO  Note: Recompile with -Xlint:deprecation for details.[0m
+2026.12.07 17:31:21 INFO  time: compiled cluedo-back-test in 4.32s[0m
+2026.12.07 17:31:21 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:31:22 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java[0m
+Dec 07, 2026 5:31:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 140
+Dec 07, 2026 5:31:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 136
+Dec 07, 2026 5:31:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 139
+2026.12.07 17:31:27 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java[0m
+Dec 07, 2026 5:31:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 144
+Dec 07, 2026 5:31:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 146
+Dec 07, 2026 5:31:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 142
+2026.12.07 17:31:29 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java[0m
+Dec 07, 2026 5:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 151
+Dec 07, 2026 5:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 150
+Dec 07, 2026 5:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 152
+2026.12.07 17:31:30 WARN  javac exited with exit code 1[0m
+2026.12.07 17:31:30 INFO  time: compiled cluedo-back-test in 9.05s[0m
+2026.12.07 17:31:30 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:31:33 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java[0m
+2026.12.07 17:31:34 INFO  Note: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java uses or overrides a deprecated API.[0m
+2026.12.07 17:31:34 INFO  Note: Recompile with -Xlint:deprecation for details.[0m
+2026.12.07 17:31:34 INFO  time: compiled cluedo-back-test in 3.43s[0m
+2026.12.07 17:31:37 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:32:02 WARN  javac exited with exit code 1[0m
+2026.12.07 17:32:02 INFO  time: compiled cluedo-back-test in 24s[0m
+2026.12.07 17:32:02 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:32:08 INFO  Note: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java uses or overrides a deprecated API.[0m
+2026.12.07 17:32:08 INFO  Note: Recompile with -Xlint:deprecation for details.[0m
+2026.12.07 17:32:08 INFO  time: compiled cluedo-back-test in 5.22s[0m
