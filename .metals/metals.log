@@ -4295,3 +4295,450 @@ WARNING: Unmatched cancel notification for request id 152
 2026.12.07 17:32:08 INFO  Note: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/adapter/in/web/DifficulteControllerIT.java uses or overrides a deprecated API.[0m
 2026.12.07 17:32:08 INFO  Note: Recompile with -Xlint:deprecation for details.[0m
 2026.12.07 17:32:08 INFO  time: compiled cluedo-back-test in 5.22s[0m
+2026.12.07 17:35:09 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:35:12 INFO  time: compiled cluedo-back-test in 3.09s[0m
+2026.12.07 17:35:12 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:35:14 INFO  time: compiled cluedo-back-test in 1.71s[0m
+2026.12.07 17:36:04 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:36:06 INFO  time: compiled cluedo-back-test in 2.24s[0m
+Dec 07, 2026 5:36:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 286
+Dec 07, 2026 5:36:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 289
+Dec 07, 2026 5:36:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 296
+2026.12.07 17:36:13 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:36:16 INFO  time: compiled cluedo-back-test in 2.24s[0m
+2026.12.07 17:36:25 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:36:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 335
+2026.12.07 17:36:27 WARN  javac exited with exit code 1[0m
+2026.12.07 17:36:27 INFO  time: compiled cluedo-back-test in 1.96s[0m
+Dec 07, 2026 5:36:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 341
+2026.12.07 17:36:29 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:37:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 354
+Dec 07, 2026 5:37:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 353
+2026.12.07 17:37:51 WARN  javac exited with exit code 1[0m
+2026.12.07 17:37:51 INFO  time: compiled cluedo-back-test in 1m21s[0m
+2026.12.07 17:39:22 INFO  Started: Metals version 1.6.9 in folders '/home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo' for client Visual Studio Code 1.149.0.[0m
+2026.12.07 17:39:22 INFO  Memory monitor started[0m
+2026.12.07 17:39:27 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.07 17:39:28 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:29 INFO  Attempting to connect to the build server...[0m
+2026.12.07 17:39:29 INFO  No running Bloop server found, starting one.[0m
+2026.12.07 17:39:35 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:37 INFO  Starting compilation server[0m
+Dec 07, 2026 5:39:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+Dec 07, 2026 5:39:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+Dec 07, 2026 5:39:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:37 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+Dec 07, 2026 5:39:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:39:39 WARN  Running javac-semanticdb failed for file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Output:
+[0m
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:38 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+Dec 07, 2026 5:39:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+2026.12.07 17:39:40 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 WARN  Running javac-semanticdb failed for file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Output:
+[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 24
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 32
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 36
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 38
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:39 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:39:40 WARN  Running javac-semanticdb failed for file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Output:
+[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+Dec 07, 2026 5:39:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 45
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 WARN  Running javac-semanticdb failed for file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Output:
+[0m
+Dec 07, 2026 5:39:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 47
+Dec 07, 2026 5:39:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 49
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:40 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:41 WARN  no build target for: /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/.metals/bsp.trace.json or /home/rafael/.cache/metals/bsp.trace.json[0m
+Dec 07, 2026 5:39:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 56
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:42 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:43 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:45 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:45 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulte.java. Using fallback presentation compiler.[0m
+2026.12.07 17:39:46 INFO  time: Connected to build server in 17s[0m
+2026.12.07 17:39:46 INFO  Connected to Build server: Bloop v2.1.2[0m
+2026.12.07 17:39:50 INFO  time: Imported build in 0.51s[0m
+2026.12.07 17:39:56 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.07 17:40:28 INFO  time: indexed workspace in 37s[0m
+2026.12.07 17:40:33 INFO  Deduplicating compilation of cluedo-back from bsp client 'Metals 1.6.9' (since 50.479s)[0m
+Dec 07, 2026 5:40:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 84
+2026.12.07 17:40:35 INFO  Deduplicating compilation of cluedo-back-test from bsp client 'Metals 1.6.9' (since 52.524s)[0m
+2026.12.07 17:40:35 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:40:35 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:40:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 88
+Dec 07, 2026 5:40:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 89
+2026.12.07 17:40:41 WARN  javac exited with exit code 1[0m
+2026.12.07 17:40:41 WARN  javac exited with exit code 1[0m
+2026.12.07 17:40:41 INFO  time: compiled cluedo-back-test in 5.82s[0m
+2026.12.07 17:40:41 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:40:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 99
+Dec 07, 2026 5:40:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 100
+2026.12.07 17:40:47 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:40:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 102
+Dec 07, 2026 5:40:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 92
+2026.12.07 17:40:47 WARN  javac exited with exit code 1[0m
+Dec 07, 2026 5:40:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 106
+2026.12.07 17:40:47 INFO  time: compiled cluedo-back-test in 5.43s[0m
+Dec 07, 2026 5:40:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 108
+Dec 07, 2026 5:40:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 112
+2026.12.07 17:40:47 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:40:47 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 116
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 117
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 114
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 120
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 123
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 94
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 122
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 124
+Dec 07, 2026 5:40:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 126
+2026.12.07 17:40:48 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 110
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 129
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 127
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 75
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 130
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 111
+2026.12.07 17:40:49 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:40:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 125
+2026.12.07 17:40:52 WARN  javac exited with exit code 1[0m
+2026.12.07 17:40:52 INFO  time: compiled cluedo-back-test in 3.92s[0m
+Dec 07, 2026 5:40:53 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 134
+Dec 07, 2026 5:40:53 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 135
+Dec 07, 2026 5:40:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 137
+Dec 07, 2026 5:40:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 139
+Dec 07, 2026 5:40:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 141
+Dec 07, 2026 5:40:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 138
+Dec 07, 2026 5:40:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 144
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 147
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 151
+2026.12.07 17:40:58 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 148
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 156
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 155
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 150
+Dec 07, 2026 5:40:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 157
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 153
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 164
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 163
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 166
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 168
+Dec 07, 2026 5:41:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 171
+2026.12.07 17:41:01 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:01 INFO  time: compiled cluedo-back-test in 2.97s[0m
+2026.12.07 17:41:01 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 188
+Dec 07, 2026 5:41:04 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 189
+2026.12.07 17:41:05 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:05 INFO  time: compiled cluedo-back-test in 4.06s[0m
+2026.12.07 17:41:05 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 208
+2026.12.07 17:41:10 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:10 INFO  time: compiled cluedo-back-test in 4.14s[0m
+2026.12.07 17:41:10 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 221
+2026.12.07 17:41:15 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:15 INFO  time: compiled cluedo-back-test in 4.82s[0m
+2026.12.07 17:41:15 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 232
+2026.12.07 17:41:19 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:19 INFO  time: compiled cluedo-back-test in 3.88s[0m
+2026.12.07 17:41:19 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:41:23 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:23 INFO  time: compiled cluedo-back-test in 4.03s[0m
+2026.12.07 17:41:23 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:41:27 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:27 INFO  time: compiled cluedo-back-test in 3.16s[0m
+2026.12.07 17:41:32 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:41:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 272
+2026.12.07 17:41:32 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:41:32 INFO  Created report: Optional[file:///home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java][0m
+2026.12.07 17:41:32 INFO  empty definition using pc, found symbol in pc: fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest#assertThat# (full report at: "/home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/.metals/.reports/metals-full/2026-12-07/r_empty-definition_(cluedo-back-test)_17-41-33-034.md")[0m
+2026.12.07 17:41:33 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:41:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 286
+Dec 07, 2026 5:41:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 288
+2026.12.07 17:41:36 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:41:38 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:38 INFO  time: compiled cluedo-back-test in 2.54s[0m
+2026.12.07 17:41:38 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:41:42 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:42 INFO  time: compiled cluedo-back-test in 2.89s[0m
+2026.12.07 17:41:42 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 322
+2026.12.07 17:41:44 WARN  javac exited with exit code 1[0m
+2026.12.07 17:41:44 INFO  time: compiled cluedo-back-test in 2.2s[0m
+2026.12.07 17:41:47 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:41:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 358
+Dec 07, 2026 5:41:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 361
+Dec 07, 2026 5:42:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 364
+Dec 07, 2026 5:42:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 365
+Dec 07, 2026 5:42:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 368
+Dec 07, 2026 5:42:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 366
+Dec 07, 2026 5:42:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 369
+Dec 07, 2026 5:42:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 372
+Dec 07, 2026 5:42:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 370
+Dec 07, 2026 5:42:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 371
+Dec 07, 2026 5:42:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 377
+2026.12.07 17:42:15 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:15 INFO  time: compiled cluedo-back-test in 28s[0m
+2026.12.07 17:42:15 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:42:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 386
+Dec 07, 2026 5:42:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 401
+Dec 07, 2026 5:42:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 406
+2026.12.07 17:42:24 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:42:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 404
+Dec 07, 2026 5:42:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 410
+2026.12.07 17:42:24 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:24 INFO  time: compiled cluedo-back-test in 8.84s[0m
+Dec 07, 2026 5:42:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 411
+Dec 07, 2026 5:42:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 413
+2026.12.07 17:42:24 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:42:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 414
+Dec 07, 2026 5:42:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 412
+2026.12.07 17:42:27 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:27 INFO  time: compiled cluedo-back-test in 2.59s[0m
+2026.12.07 17:42:29 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:42:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 436
+2026.12.07 17:42:31 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:31 INFO  time: compiled cluedo-back-test in 2.4s[0m
+2026.12.07 17:42:34 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:42:36 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:36 INFO  time: compiled cluedo-back-test in 1.82s[0m
+2026.12.07 17:42:38 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:42:40 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:40 INFO  time: compiled cluedo-back-test in 2.2s[0m
+Dec 07, 2026 5:42:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 498
+2026.12.07 17:42:44 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:42:46 WARN  javac exited with exit code 1[0m
+2026.12.07 17:42:46 INFO  time: compiled cluedo-back-test in 2.36s[0m
+2026.12.07 17:42:46 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:43:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 554
+Dec 07, 2026 5:43:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 555
+2026.12.07 17:43:17 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:43:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 559
+Dec 07, 2026 5:43:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 560
+Dec 07, 2026 5:43:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 565
+Dec 07, 2026 5:43:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 558
+Dec 07, 2026 5:43:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 563
+2026.12.07 17:43:18 WARN  javac exited with exit code 1[0m
+2026.12.07 17:43:18 INFO  time: compiled cluedo-back-test in 30s[0m
+2026.12.07 17:43:18 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:43:22 WARN  javac exited with exit code 1[0m
+2026.12.07 17:43:22 INFO  time: compiled cluedo-back-test in 4.37s[0m
+2026.12.07 17:43:22 INFO  compiling cluedo-back-test (1 java source)[0m
+Dec 07, 2026 5:43:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 594
+2026.12.07 17:44:02 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:44:02 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:44:05 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:44:05 INFO  empty definition using pc, found symbol in pc: fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest#assertThat# (full report at: "/home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/.metals/.reports/metals-full/2026-12-07/r_empty-definition_(cluedo-back-test)_17-41-33-034.md")[0m
+Dec 07, 2026 5:44:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 609
+Dec 07, 2026 5:44:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 610
+2026.12.07 17:44:51 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:44:51 WARN  javac exited with exit code 1[0m
+2026.12.07 17:44:51 INFO  time: compiled cluedo-back-test in 1m28s[0m
+2026.12.07 17:44:51 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:44:54 WARN  javac exited with exit code 1[0m
+2026.12.07 17:44:54 INFO  time: compiled cluedo-back-test in 2.38s[0m
+2026.12.07 17:45:06 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+2026.12.07 17:46:51 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/test/java/fr/miage/cluedo/solveur/domain/model/NiveauDifficulteTest.java[0m
+Dec 07, 2026 5:46:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 630
+Dec 07, 2026 5:46:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 632
+Dec 07, 2026 5:47:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 659
+2026.12.07 17:47:17 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:47:22 INFO  time: compiled cluedo-back-test in 4.68s[0m
+2026.12.07 17:47:22 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:47:25 INFO  time: compiled cluedo-back-test in 3.19s[0m
+2026.12.07 17:48:39 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:48:42 INFO  time: compiled cluedo-back-test in 2.31s[0m
+2026.12.07 17:48:42 INFO  compiling cluedo-back-test (1 java source)[0m
+2026.12.07 17:48:43 WARN  javac exited with exit code 1[0m
+2026.12.07 17:48:43 INFO  time: compiled cluedo-back-test in 1.13s[0m
+Dec 07, 2026 5:48:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 703
