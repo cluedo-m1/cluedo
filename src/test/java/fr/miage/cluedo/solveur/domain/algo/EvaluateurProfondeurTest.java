@@ -285,6 +285,38 @@ class EvaluateurProfondeurTest {
                 assertThat(resultat.etapes()).isEmpty();
 
         }
+        @Test 
+        void devraitTraiterPlusieursExclusionsIndependantes() {
+                Variable coupable = variable("Coupable", "Alice", "Bob");
+                Variable lieu = variable("Lieu", "Salle", "Cuisine");
+                Variable arme = variable("Arme", "Couteau", "Poison");
+
+                List<Variable> variables = List.of(coupable, lieu, arme);
+
+                List<Exclusion> exclusions = List.of(
+                        new Exclusion("Coupable", "Bob"),
+                        new Exclusion("Lieu", "Cuisine"),
+                        new Exclusion("Arme", "Poison")
+                );
+
+                EvaluationDifficulte resultat =
+                        EvaluateurProfondeur.evaluer(
+                                variables,
+                                exclusions,
+                                List.of()
+                        );
+
+                assertThat(resultat.profondeur()).isEqualTo(1);
+                assertThat(resultat.niveau()).isEqualTo(NiveauDifficulte.FACILE);
+                assertThat(resultat.hypothesesNecessaires()).isFalse();
+                assertThat(resultat.etapes()).hasSize(3);
+
+                assertThat(resultat.etapes())
+                        .allSatisfy(etape -> {
+                                assertThat(etape.niveau()).isEqualTo(1);
+                                assertThat(etape.dependances()).isEmpty();
+                        });
+        }
 
         private static Variable variable(String nom, String... valeurs) {
                 return new Variable(nom, new LinkedHashSet<>(List.of(valeurs)));
