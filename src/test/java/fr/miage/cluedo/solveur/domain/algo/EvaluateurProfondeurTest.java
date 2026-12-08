@@ -317,6 +317,44 @@ class EvaluateurProfondeurTest {
                                 assertThat(etape.dependances()).isEmpty();
                         });
         }
+        @Test
+        void neDevraitPasEnregistrerDeuxFoisLeMemeRetrait() {
+                Variable coupable = variable("Coupable", "Alice", "Bob");
+                Variable lieu = variable("Lieu", "Salle");
+
+                List<Variable> variables = List.of(coupable, lieu);
+
+                List<Contrainte> contraintes = List.of(
+                        implication(
+                                coupable, lieu,
+                                "Alice", Set.of("Cuisine"),
+                                "Alice impose Cuisine"
+                        ),
+                        implication(
+                                coupable, lieu,
+                                "Alice", Set.of("Cuisine"),
+                                "Deuxième contrainte identique"
+                        )
+                );
+
+                EvaluationDifficulte resultat =
+                        EvaluateurProfondeur.evaluer(
+                                variables,
+                                List.of(),
+                                contraintes
+                        );
+
+                assertThat(resultat.profondeur()).isEqualTo(1);
+                assertThat(resultat.etapes()).hasSize(1);
+
+                assertThat(resultat.etapes())
+                        .extracting(EtapePreuve::variable)
+                        .containsExactly("Coupable");
+
+                assertThat(resultat.etapes())
+                        .extracting(EtapePreuve::valeur)
+                        .containsExactly("Alice");
+        }
 
         private static Variable variable(String nom, String... valeurs) {
                 return new Variable(nom, new LinkedHashSet<>(List.of(valeurs)));

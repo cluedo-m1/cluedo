@@ -103,4 +103,34 @@ class DifficulteControllerIT {
                 .content(json))
                 .andExpect(status().isBadRequest());
     }
+    @Test 
+    void devraitRetournerLaStructureCompleteDuJson() throws Exception{
+        String json = "{" + VARIABLES + """
+                ,
+                "indices": [
+                  {"type": "EXCLUSION", "variable": "Lieu", "valeur": "salle"},
+                  {"type": "IMPLICATION", "variableX": "Coupable", "valeurX": "Alice",
+                   "variableY": "Lieu", "valeursAutoriseesY": ["salle"]},
+                  {"type": "IMPLICATION", "variableX": "Coupable", "valeurX": "Chloé",
+                   "variableY": "Lieu", "valeursAutoriseesY": ["salle"]},
+                  {"type": "IMPLICATION", "variableX": "Coupable", "valeurX": "Bob",
+                   "variableY": "Lieu", "valeursAutoriseesY": ["imprimante"]}
+                ]
+                }
+                """;
+        mockMvc.perform(post("/api/v1/deduction/difficulte")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.profondeur").exists())
+                .andExpect(jsonPath("$.niveau").exists())
+                .andExpect(jsonPath("$.hypothesesNecessaires").exists())
+                .andExpect(jsonPath("$.etapes").isArray())
+                .andExpect(jsonPath("$.etapes[0].variable").exists())
+                .andExpect(jsonPath("$.etapes[0].valeur").exists())
+                .andExpect(jsonPath("$.etapes[0].niveau").exists())
+                .andExpect(jsonPath("$.etapes[0].cause").exists())
+                .andExpect(jsonPath("$.etapes[0].dependances").isArray());
+    }
+    
 }
