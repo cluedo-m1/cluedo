@@ -135,7 +135,7 @@ class DifficulteControllerIT {
                 .andExpect(jsonPath("$.etapes[0].dependances").isArray());
     }
     @Test
-    void devraitRetournerLesEtapesAvecLeursDependances() throws Exception {
+     void devraitRetournerLesEtapesAvecLeursDependances() throws Exception {
 
         String json = "{" + VARIABLES + """
                 ,
@@ -164,5 +164,22 @@ class DifficulteControllerIT {
                         hasItem("Lieu=salle")))
                 .andExpect(jsonPath("$.etapes[2].dependances",
                         hasItem("Lieu=salle")));
+    }
+   @Test
+    void devraitRepondre400PourUnCorpsJsonInvalide() throws Exception {
+
+        String json = """
+                {
+                  "variables": {
+                    "Coupable": ["Alice", "Bob"],
+                  },
+                  "indices": []
+                }
+                """;
+
+        mockMvc.perform(post("/api/v1/deduction/difficulte")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json))
+                .andExpect(status().isBadRequest());
     }
 }
