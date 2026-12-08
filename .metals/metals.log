@@ -5219,3 +5219,11 @@ WARNING: Unmatched cancel notification for request id 615
 2026.12.08 10:28:11 INFO  time: compiled cluedo-back in 3.61s[0m
 2026.12.08 10:28:19 INFO  compiling cluedo-back (1 java source)[0m
 2026.12.08 10:28:23 INFO  time: compiled cluedo-back in 4.47s[0m
+2026.12.08 10:31:10 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:31:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 725
+Dec 08, 2026 10:31:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 722
+2026.12.08 10:34:02 INFO  time: compiled cluedo-back in 2m51s[0m
+2026.12.08 10:34:02 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:34:06 INFO  time: compiled cluedo-back in 3.57s[0m

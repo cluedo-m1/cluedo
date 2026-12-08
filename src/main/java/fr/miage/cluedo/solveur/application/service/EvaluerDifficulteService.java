@@ -38,7 +38,7 @@ public class EvaluerDifficulteService implements EvaluerDifficulteUseCase {
 
         for (Indice indice : indices) {
 
-            if (indice instanceof Exclusion e) {
+            if(indice instanceof Exclusion e) {
                 variable(variablesMap, e.variable());
                 exclusions.add(e);
 
@@ -63,12 +63,12 @@ public class EvaluerDifficulteService implements EvaluerDifficulteUseCase {
     }
 
     private Variable variable(Map<String, Variable> variables, String nom) {
-        Variable v = variables.get(nom);
+        Variable var = variables.get(nom);
 
-        if (v == null) {
+        if (var == null) {
             throw new EnqueteInvalideException("Variable inconnue : " + nom);
         }
 
-        return v;
+        return var;
     }
 }
