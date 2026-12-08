@@ -5062,3 +5062,160 @@ WARNING: Unmatched cancel notification for request id 7
 2026.12.07 20:51:06 INFO  time: Imported build in 0.45s[0m
 2026.12.07 20:51:11 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
 2026.12.07 20:51:14 INFO  time: indexed workspace in 8.46s[0m
+Dec 08, 2026 10:24:08 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 33
+2026.12.08 10:24:55 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 102
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 105
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 107
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 109
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 112
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 108
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 113
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 117
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 114
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 115
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 122
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 120
+Dec 08, 2026 10:25:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 121
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 130
+2026.12.08 10:25:05 WARN  javac exited with exit code 1[0m
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 132
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 129
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 128
+2026.12.08 10:25:05 INFO  time: compiled cluedo-back in 9.82s[0m
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 134
+2026.12.08 10:25:05 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:25:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 141
+Dec 08, 2026 10:25:06 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 143
+2026.12.08 10:25:10 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:10 INFO  time: compiled cluedo-back in 4.55s[0m
+2026.12.08 10:25:14 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:25:21 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:21 INFO  time: compiled cluedo-back in 7.02s[0m
+2026.12.08 10:25:21 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:25:24 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:24 INFO  time: compiled cluedo-back in 3.29s[0m
+2026.12.08 10:25:25 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 207
+Dec 08, 2026 10:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 208
+Dec 08, 2026 10:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 209
+2026.12.08 10:25:31 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:31 INFO  time: compiled cluedo-back in 5.14s[0m
+2026.12.08 10:25:31 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:25:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 226
+Dec 08, 2026 10:25:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 228
+Dec 08, 2026 10:25:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 244
+2026.12.08 10:25:35 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:35 INFO  time: compiled cluedo-back in 3.76s[0m
+2026.12.08 10:25:35 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:25:38 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:38 INFO  time: compiled cluedo-back in 3.49s[0m
+2026.12.08 10:25:38 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:25:42 WARN  javac exited with exit code 1[0m
+2026.12.08 10:25:42 INFO  time: compiled cluedo-back in 3.17s[0m
+Dec 08, 2026 10:26:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 292
+2026.12.08 10:26:15 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:26:18 WARN  javac exited with exit code 1[0m
+2026.12.08 10:26:18 INFO  time: compiled cluedo-back in 2.81s[0m
+Dec 08, 2026 10:26:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 350
+Dec 08, 2026 10:26:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 352
+2026.12.08 10:26:26 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:26:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 365
+2026.12.08 10:26:30 WARN  javac exited with exit code 1[0m
+2026.12.08 10:26:30 INFO  time: compiled cluedo-back in 4.96s[0m
+2026.12.08 10:26:30 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:26:36 WARN  javac exited with exit code 1[0m
+2026.12.08 10:26:36 INFO  time: compiled cluedo-back in 5.5s[0m
+2026.12.08 10:26:36 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:26:39 WARN  javac exited with exit code 1[0m
+2026.12.08 10:26:39 INFO  time: compiled cluedo-back in 2.55s[0m
+Dec 08, 2026 10:26:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 418
+2026.12.08 10:26:48 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:26:51 WARN  javac exited with exit code 1[0m
+2026.12.08 10:26:51 INFO  time: compiled cluedo-back in 2.81s[0m
+Dec 08, 2026 10:27:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 461
+2026.12.08 10:27:09 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:27:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 492
+2026.12.08 10:27:13 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:13 INFO  time: compiled cluedo-back in 4.45s[0m
+2026.12.08 10:27:13 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:18 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:18 INFO  time: compiled cluedo-back in 4.14s[0m
+2026.12.08 10:27:18 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:21 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:21 INFO  time: compiled cluedo-back in 3.57s[0m
+2026.12.08 10:27:21 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:27:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 532
+Dec 08, 2026 10:27:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 536
+Dec 08, 2026 10:27:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 535
+2026.12.08 10:27:27 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:27 INFO  time: compiled cluedo-back in 5.26s[0m
+2026.12.08 10:27:28 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:27:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 558
+Dec 08, 2026 10:27:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 563
+Dec 08, 2026 10:27:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 568
+Dec 08, 2026 10:27:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 566
+Dec 08, 2026 10:27:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 567
+2026.12.08 10:27:38 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:38 INFO  time: compiled cluedo-back in 9.18s[0m
+2026.12.08 10:27:38 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:41 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:41 INFO  time: compiled cluedo-back in 3.07s[0m
+2026.12.08 10:27:41 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:44 WARN  javac exited with exit code 1[0m
+2026.12.08 10:27:44 INFO  time: compiled cluedo-back in 3.5s[0m
+2026.12.08 10:27:44 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:48 INFO  time: compiled cluedo-back in 3.94s[0m
+Dec 08, 2026 10:27:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 615
+2026.12.08 10:27:57 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:27:59 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/algo/EvaluateurProfondeur.java[0m
+2026.12.08 10:28:03 INFO  time: compiled cluedo-back in 5.08s[0m
+2026.12.08 10:28:03 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:28:06 INFO  time: compiled cluedo-back in 3.32s[0m
+2026.12.08 10:28:08 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:28:11 INFO  time: compiled cluedo-back in 3.61s[0m
+2026.12.08 10:28:19 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:28:23 INFO  time: compiled cluedo-back in 4.47s[0m
