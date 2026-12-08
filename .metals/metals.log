@@ -5227,3 +5227,42 @@ WARNING: Unmatched cancel notification for request id 722
 2026.12.08 10:34:02 INFO  time: compiled cluedo-back in 2m51s[0m
 2026.12.08 10:34:02 INFO  compiling cluedo-back (1 java source)[0m
 2026.12.08 10:34:06 INFO  time: compiled cluedo-back in 3.57s[0m
+2026.12.08 10:35:52 INFO  Started: Metals version 1.6.9 in folders '/home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo' for client Visual Studio Code 1.149.0.[0m
+2026.12.08 10:35:52 INFO  Memory monitor started[0m
+2026.12.08 10:35:56 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.08 10:35:56 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:35:57 INFO  Attempting to connect to the build server...[0m
+2026.12.08 10:35:57 INFO  No running Bloop server found, starting one.[0m
+Dec 08, 2026 10:35:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Dec 08, 2026 10:35:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.12.08 10:35:58 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:35:58 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:35:59 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:36:00 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:36:00 INFO  Starting compilation server[0m
+2026.12.08 10:36:02 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:36:03 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:36:05 INFO  no build target found for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/application/service/EvaluerDifficulteService.java. Using fallback presentation compiler.[0m
+2026.12.08 10:36:05 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/.metals/bsp.trace.json or /home/rafael/.cache/metals/bsp.trace.json[0m
+2026.12.08 10:36:10 INFO  time: Connected to build server in 13s[0m
+2026.12.08 10:36:10 INFO  Connected to Build server: Bloop v2.1.2[0m
+2026.12.08 10:36:11 INFO  time: Imported build in 0.45s[0m
+2026.12.08 10:36:18 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.08 10:36:21 INFO  time: indexed workspace in 9.58s[0m
+Dec 08, 2026 10:37:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.12.08 10:37:45 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:37:50 INFO  time: compiled cluedo-back in 4.19s[0m
+2026.12.08 10:37:50 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:37:50 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EvaluationDifficulte.java[0m
+2026.12.08 10:37:51 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EvaluationDifficulte.java[0m
+2026.12.08 10:37:52 WARN  Could not load snapshot text for /home/rafael/code/Nanterre/Informatique/M1/Projet_S7/cluedo/src/main/java/fr/miage/cluedo/solveur/domain/model/EvaluationDifficulte.java[0m
+2026.12.08 10:37:52 INFO  time: compiled cluedo-back in 2.46s[0m
+2026.12.08 10:37:55 INFO  compiling cluedo-back (1 java source)[0m
+Dec 08, 2026 10:37:57 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 138
+2026.12.08 10:37:58 INFO  time: compiled cluedo-back in 2.51s[0m
+2026.12.08 10:38:04 INFO  compiling cluedo-back (1 java source)[0m
+2026.12.08 10:38:06 INFO  time: compiled cluedo-back in 2.19s[0m
