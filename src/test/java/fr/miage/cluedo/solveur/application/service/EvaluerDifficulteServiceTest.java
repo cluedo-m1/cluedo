@@ -44,7 +44,7 @@ class EvaluerDifficulteServiceTest {
     void devraitRefuserUneExclusionSurUneVariableInconnue() {
         Map<String,Set<String>> domaines = domainesDeReference();
         List<Indice> indices = List.of(
-            new Exclusion("Arme","x")
+            new Exclusion("Arme","pistolet")
         );
         assertThatThrownBy(() -> service.evaluer(domaines, indices)).isInstanceOf(EnqueteInvalideException.class);
     }
@@ -56,7 +56,7 @@ class EvaluerDifficulteServiceTest {
 
         List<Indice> indicesVariableY = List.of(new Implication("Coupable", "Alice","Arme", Set.of("x")));
 
-        List<Indice> indicesVariableX = List.of(new Implication("Arme", "x","Lieu", Set.of("salle")));
+        List<Indice> indicesVariableX = List.of(new Implication("Arme", "pistolet","Lieu", Set.of("salle")));
 
         assertThatThrownBy(() ->
                 service.evaluer(domaines, indicesVariableY)

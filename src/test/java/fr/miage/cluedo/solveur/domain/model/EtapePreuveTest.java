@@ -1,32 +1,52 @@
 
 package fr.miage.cluedo.solveur.domain.model;
 
-import org.junit.jupiter.api.Test;
-
 import java.util.ArrayList;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import org.junit.jupiter.api.Test;
 
 class EtapePreuveTest {
 
     @Test
     void devraitAccepterUneEtapeDeNiveau1SansDependance() {
-        List<EtapePreuve> dependances = List.of();
-
         EtapePreuve etape = new EtapePreuve(
                 "Coupable",
                 "Alice",
                 1,
                 "Indice initial",
-                dependances
+                List.of()
         );
 
         assertThat(etape.variable()).isEqualTo("Coupable");
         assertThat(etape.valeur()).isEqualTo("Alice");
         assertThat(etape.niveau()).isEqualTo(1);
+        assertThat(etape.cause()).isEqualTo("Indice initial");
         assertThat(etape.dependances()).isEmpty();
+    }
+
+    @Test
+    void devraitAccepterUneDependanceDeNiveauInferieur() {
+        EtapePreuve dependance = new EtapePreuve(
+                "Lieu",
+                "Salle",
+                1,
+                "Indice initial",
+                List.of()
+        );
+
+        EtapePreuve etape = new EtapePreuve(
+                "Coupable",
+                "Alice",
+                2,
+                "Déduction",
+                List.of(dependance)
+        );
+
+        assertThat(etape.dependances())
+                .containsExactly(dependance);
     }
 
     @Test
@@ -95,5 +115,49 @@ class EtapePreuveTest {
 
         assertThatThrownBy(() -> etape.dependances().add(dependance))
                 .isInstanceOf(UnsupportedOperationException.class);
+    }
+
+    @Test
+    void devraitRefuserUneVariableNull() {
+        assertThatThrownBy(() -> new EtapePreuve(
+                null,
+                "Alice",
+                1,
+                "Indice initial",
+                List.of()
+        )).isInstanceOf(NullPointerException.class);
+    }
+
+    @Test
+    void devraitRefuserUneValeurNull() {
+        assertThatThrownBy(() -> new EtapePreuve(
+                "Coupable",
+                null,
+                1,
+                "Indice initial",
+                List.of()
+        )).isInstanceOf(NullPointerException.class);
+    }
+
+    @Test
+    void devraitRefuserUneCauseNull() {
+        assertThatThrownBy(() -> new EtapePreuve(
+                "Coupable",
+                "Alice",
+                1,
+                null,
+                List.of()
+        )).isInstanceOf(NullPointerException.class);
+    }
+
+    @Test
+    void devraitRefuserUneListeDeDependancesNull() {
+        assertThatThrownBy(() -> new EtapePreuve(
+                "Coupable",
+                "Alice",
+                1,
+                "Indice initial",
+                null
+        )).isInstanceOf(NullPointerException.class);
     }
 }
