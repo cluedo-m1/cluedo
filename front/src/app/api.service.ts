@@ -78,6 +78,27 @@ export interface VerificationTrajet {
   dureeMinimale: number | null;
 }
 
+export interface ScoreRequete {
+  pseudoJoueur: string;
+  indicesUtilisesIds: number[];
+  /** accusation finale : une valeur pour chaque variable de l'enquête */
+  hypotheseFinale: Record<string, string>;
+}
+
+export interface Score {
+  id: number;
+  pseudoJoueur: string;
+  resolu: boolean;
+  coupDeChance: boolean;
+  nbIndicesUtilises: number;
+  meilleurScorePossible: number;
+  /** indices en trop par rapport au minimum ; null si l'accusation est fausse */
+  ecart: number | null;
+  scorePoints: number;
+  indicesOptimauxIds: number[];
+  etatsExploresBfs: number;
+}
+
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private readonly http = inject(HttpClient);
@@ -94,6 +115,14 @@ export class ApiService {
 
   filtrer(enqueteId: number, requete: FiltrageRequete): Observable<Filtrage> {
     return this.http.post<Filtrage>(`${API_URL}/joueur/enquetes/${enqueteId}/filtrages`, requete);
+  }
+
+  noter(enqueteId: number, requete: ScoreRequete): Observable<Score> {
+    return this.http.post<Score>(`${API_URL}/joueur/enquetes/${enqueteId}/scores`, requete);
+  }
+
+  scores(enqueteId: number): Observable<Score[]> {
+    return this.http.get<Score[]>(`${API_URL}/joueur/enquetes/${enqueteId}/scores`);
   }
 
   /** F3 : le trajet est-il possible dans le temps écoulé ? */
