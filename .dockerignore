@@ -1,0 +1,12 @@
+# Tout ce qui n'est pas utile à la construction de l'image du back
+.git
+.gradle
+build
+bin
+front
+doc
+site
+.idea
+.vscode
+.bloop
+.metals
