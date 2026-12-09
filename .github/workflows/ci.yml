@@ -57,7 +57,7 @@ jobs:
           node-version: '24'
           cache: npm
           cache-dependency-path: front/package-lock.json
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm test -- --watch=false
       - run: npm run build
 
