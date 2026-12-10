@@ -11,6 +11,12 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class GenerateurEnqueteDuJourTest {
 
+    private static final String SECRET =
+            "secret-de-test-proctor-1234567890123456";
+
+    private static final double SEUIL =
+            GenerateurEnqueteDuJour.SEUIL_PAR_DEFAUT;
+
     private final LocalDate date =
             LocalDate.of(2026, 12, 8);
 
@@ -42,7 +48,10 @@ class GenerateurEnqueteDuJourTest {
     );
 
     private final GenerateurEnqueteDuJour generateur =
-            new GenerateurEnqueteDuJour();
+            new GenerateurEnqueteDuJour(
+                    SEUIL,
+                    GenerateurEnqueteDuJour.MAX_TENTATIVES_PAR_DEFAUT,
+                    SECRET);
 
     private Enquete generer(
             LocalDate date,
@@ -101,8 +110,12 @@ class GenerateurEnqueteDuJourTest {
 
         assertTrue(
                 SignatureEnquete.distance(
-                        precedente, nouvelle) >= 0.5
+                        precedente, nouvelle) >= SEUIL
         );
+
+        assertNotEquals(
+                precedente.solution(),
+                nouvelle.solution());
     }
 
     @Test
@@ -114,8 +127,16 @@ class GenerateurEnqueteDuJourTest {
 
         assertTrue(
                 SignatureEnquete.distance(
-                        premier, nouveau) >= 0.5
+                        premier, nouveau) >= SEUIL
         );
+
+        assertNotEquals(
+                premier.solution(),
+                nouveau.solution());
+
+        assertNotEquals(
+                premier.seed(),
+                nouveau.seed());
     }
 
     @Test
@@ -136,10 +157,12 @@ class GenerateurEnqueteDuJourTest {
 
     @Test
     void retourneUnEchecApresLaDerniereTentative() {
+
         Enquete premier = generer(date, List.of());
 
         GenerateurEnqueteDuJour limite =
-                new GenerateurEnqueteDuJour(0.5, 1);
+                new GenerateurEnqueteDuJour(
+                        SEUIL, 1, SECRET);
 
         assertTrue(
                 limite.generer(
@@ -153,16 +176,18 @@ class GenerateurEnqueteDuJourTest {
     @Test
     void refuseUnSeuilInvalide() {
         assertThrows(IllegalArgumentException.class,
-                () -> new GenerateurEnqueteDuJour(-0.1, 100));
+                () -> new GenerateurEnqueteDuJour(
+                        -0.1, 100, SECRET));
 
         assertThrows(IllegalArgumentException.class,
-                () -> new GenerateurEnqueteDuJour(1.1, 100));
+                () -> new GenerateurEnqueteDuJour(
+                        1.1, 100, SECRET));
     }
 
     @Test
     void refuseUnNombreDeTentativesInvalide() {
         assertThrows(IllegalArgumentException.class,
-                () -> new GenerateurEnqueteDuJour(0.5, 0));
+                () -> new GenerateurEnqueteDuJour(
+                        SEUIL, 0, SECRET));
     }
 }
-

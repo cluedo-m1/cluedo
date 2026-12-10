@@ -6,35 +6,43 @@ import org.junit.jupiter.api.Test;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
-import java.util.Map;
 import java.util.List;
+import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class SimulationDiversiteTest {
 
-    private static final int NB_JOURS = 3650;
+    private static final int NOMBRE_JOURS = 3650;
+    private static final int HISTORIQUE_JOURS = 30;
+
+    private final GenerateurEnqueteDuJour generateur =
+            new GenerateurEnqueteDuJour(
+                    GenerateurEnqueteDuJour.SEUIL_PAR_DEFAUT,
+                    GenerateurEnqueteDuJour.MAX_TENTATIVES_PAR_DEFAUT,
+                    "secret-de-simulation-proctor-1234567890"
+            );
 
     @Test
     void doitGenererDixAnsSansRepetitionSurTrenteJours() {
 
-        GenerateurEnqueteDuJour generateur =
-                new GenerateurEnqueteDuJour();
+        LocalDate dateDebut = LocalDate.of(2026, 1, 1);
 
         Map<LocalDate, Enquete> historique =
                 new LinkedHashMap<>();
 
-        LocalDate debut = LocalDate.of(2026, 1, 1);
-
         double distanceMinimale = 1.0;
 
-        for (int i = 0; i < NB_JOURS; i++) {
+        for (int jour = 0; jour < NOMBRE_JOURS; jour++) {
 
-            LocalDate date = debut.plusDays(i);
+            LocalDate date = dateDebut.plusDays(jour);
 
             historique.keySet().removeIf(
-                    ancienne -> ancienne.isBefore(
-                            date.minusDays(30)));
+                    ancienneDate -> ancienneDate.isBefore(
+                            date.minusDays(HISTORIQUE_JOURS)));
+
+            List<Enquete> anciennesEnquetes =
+                    new ArrayList<>(historique.values());
 
             List<Suspect> suspects =
                     CatalogueEnqueteDuJour
@@ -46,13 +54,13 @@ class SimulationDiversiteTest {
                     CatalogueEnquete.lieux(),
                     CatalogueEnquete.horaires(),
                     CatalogueEnquete.moyensAcces(),
-                    new ArrayList<>(historique.values())
+                    anciennesEnquetes
             ).orElseThrow(() -> new AssertionError(
-                    "Echec de generation pour le " + date));
+                    "Generation impossible pour le " + date));
 
             assertEquals(4, enquete.suspects().size());
 
-            for (Enquete ancienne : historique.values()) {
+            for (Enquete ancienne : anciennesEnquetes) {
 
                 double distance =
                         SignatureEnquete.distance(
@@ -74,10 +82,10 @@ class SimulationDiversiteTest {
             historique.put(date, enquete);
         }
 
-        System.out.println("Jours valides : " + NB_JOURS);
+        System.out.println(
+                "Nombre de jours valides : " + NOMBRE_JOURS);
 
-        System.out.printf(
-                "Distance minimale : %.3f%n",
-                distanceMinimale);
+        System.out.println(
+                "Distance minimale : " + distanceMinimale);
     }
 }
