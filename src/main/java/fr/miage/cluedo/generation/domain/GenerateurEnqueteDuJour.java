@@ -6,6 +6,8 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.Random;
+import java.util.Base64;
+import java.security.SecureRandom;
 
 public final class GenerateurEnqueteDuJour {
 
@@ -14,6 +16,7 @@ public final class GenerateurEnqueteDuJour {
 
     private final double seuil;
     private final int maxTentatives;
+    private final GraineQuotidienne graine;
 
     private final GenerateurAffaire generateur =
             new GenerateurAffaire();
@@ -24,23 +27,41 @@ public final class GenerateurEnqueteDuJour {
 
     public GenerateurEnqueteDuJour(
             double seuil,
-            int maxTentatives
-    ) {
+            int maxTentatives) {
+
+        this(seuil, maxTentatives, creerSecretAleatoire());
+    }
+
+    public GenerateurEnqueteDuJour(
+            double seuil,
+            int maxTentatives,
+            String secret) {
+
         if (!Double.isFinite(seuil)
                 || seuil < 0 || seuil > 1) {
+
             throw new IllegalArgumentException(
-                    "Le seuil doit être compris entre 0 et 1"
-            );
+                    "Le seuil doit être compris entre 0 et 1");
         }
 
         if (maxTentatives <= 0) {
+
             throw new IllegalArgumentException(
-                    "Le nombre de tentatives doit être positif"
-            );
+                    "Le nombre de tentatives doit être positif");
         }
 
         this.seuil = seuil;
         this.maxTentatives = maxTentatives;
+        this.graine = new GraineQuotidienne(secret);
+    }
+
+    private static String creerSecretAleatoire() {
+
+        byte[] secret = new byte[32];
+
+        new SecureRandom().nextBytes(secret);
+
+        return Base64.getEncoder().encodeToString(secret);
     }
 
     public Optional<Enquete> generer(
@@ -49,12 +70,12 @@ public final class GenerateurEnqueteDuJour {
             List<Lieu> lieux,
             List<Horaire> horaires,
             List<MoyenAcces> moyensAcces,
-            List<Enquete> historique
-    ) {
+            List<Enquete> historique) {
+
         Objects.requireNonNull(date);
         Objects.requireNonNull(historique);
 
-        Random alea = new Random(date.toEpochDay());
+        Random alea = new Random(graine.calculer(date));
 
         for (int tentative = 0;
              tentative < maxTentatives;
@@ -68,8 +89,7 @@ public final class GenerateurEnqueteDuJour {
                             lieux,
                             horaires,
                             moyensAcces,
-                            seed
-                    );
+                            seed);
 
             if (resultat.isEmpty()) {
                 continue;
@@ -89,8 +109,8 @@ public final class GenerateurEnqueteDuJour {
 
     public boolean estSuffisammentDifferent(
             Enquete candidat,
-            List<Enquete> historique
-    ) {
+            List<Enquete> historique) {
+
         Objects.requireNonNull(candidat);
         Objects.requireNonNull(historique);
 
@@ -98,7 +118,6 @@ public final class GenerateurEnqueteDuJour {
                 .allMatch(enquete ->
                         SignatureEnquete.distance(
                                 candidat, enquete
-                        ) >= seuil
-                );
+                        ) >= seuil);
     }
 }

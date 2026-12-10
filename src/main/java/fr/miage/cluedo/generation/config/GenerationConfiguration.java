@@ -15,6 +15,7 @@ import fr.miage.cluedo.generation.domain.GenerateurEnqueteDuJour;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.beans.factory.annotation.Value;
 
 import org.springframework.transaction.PlatformTransactionManager;
 import org.springframework.transaction.TransactionDefinition;
@@ -41,10 +42,20 @@ public class GenerationConfiguration {
                 generateur, repository);
     }
 
+
     @Bean
-    public GenerateurEnqueteDuJour generateurEnqueteDuJour() {
+public GenerateurEnqueteDuJour generateurEnqueteDuJour(
+        @Value("${cluedo.daily.secret:}") String secret) {
+
+    if (secret.isBlank()) {
         return new GenerateurEnqueteDuJour();
     }
+
+    return new GenerateurEnqueteDuJour(
+            GenerateurEnqueteDuJour.SEUIL_PAR_DEFAUT,
+            GenerateurEnqueteDuJour.MAX_TENTATIVES_PAR_DEFAUT,
+            secret);
+}
 
     @Bean
     public GenererEnqueteDuJourUseCase genererEnqueteDuJourUseCase(
