@@ -9,7 +9,7 @@ import java.util.Random;
 
 public final class GenerateurEnqueteDuJour {
 
-    public static final double SEUIL_PAR_DEFAUT = 0.5;
+    public static final double SEUIL_PAR_DEFAUT = 0.4;
     public static final int MAX_TENTATIVES_PAR_DEFAUT = 100;
 
     private final double seuil;
