@@ -3,6 +3,7 @@ import { Component, DestroyRef, inject, signal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Subscription } from 'rxjs';
 import { ApiService, Enquete, Filtrage } from '../api.service';
+import { AccusationFinale } from './accusation-finale/accusation-finale';
 
 /**
  * Écran de filtrage d'hypothèses : le joueur coche les indices recueillis et fixe une hypothèse
@@ -11,6 +12,7 @@ import { ApiService, Enquete, Filtrage } from '../api.service';
  */
 @Component({
   selector: 'app-filtrage-enquete',
+  imports: [AccusationFinale],
   styleUrl: './filtrage-enquete.css',
   templateUrl: './filtrage-enquete.html',
 })

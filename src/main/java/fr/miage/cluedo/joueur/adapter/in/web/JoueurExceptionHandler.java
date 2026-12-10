@@ -1,6 +1,7 @@
 package fr.miage.cluedo.joueur.adapter.in.web;
 
 import fr.miage.cluedo.joueur.application.EnqueteIntrouvableException;
+import fr.miage.cluedo.joueur.application.ScoreIntrouvableException;
 import fr.miage.cluedo.joueur.domain.EnqueteInvalideException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -22,6 +23,13 @@ class JoueurExceptionHandler {
     ProblemDetail enqueteIntrouvable(EnqueteIntrouvableException exception) {
         ProblemDetail probleme = ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, exception.getMessage());
         probleme.setTitle("Enquête introuvable");
+        return probleme;
+    }
+
+    @ExceptionHandler(ScoreIntrouvableException.class)
+    ProblemDetail scoreIntrouvable(ScoreIntrouvableException exception) {
+        ProblemDetail probleme = ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, exception.getMessage());
+        probleme.setTitle("Score introuvable");
         return probleme;
     }
 
