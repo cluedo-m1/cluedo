@@ -236,6 +236,7 @@ class ServiceGenerationEnqueteDuJourTest {
         when(repository.trouverParDate(DATE))
                 .thenReturn(
                         Optional.empty(),
+                        Optional.empty(),
                         Optional.of(enquete));
 
         Enquete premiere = service.obtenirEnqueteDuJour();
@@ -279,4 +280,98 @@ class ServiceGenerationEnqueteDuJourTest {
 
         verify(repository).trouverParDate(DATE);
     }
+
+@Test
+void doitVerrouillerAvantDeGenerer() {
+
+    Enquete enquete = creerEnquete();
+
+    preparerGeneration(enquete);
+
+    service.obtenirEnqueteDuJour();
+
+    var ordre = inOrder(repository, generateur);
+
+    ordre.verify(repository).trouverParDate(DATE);
+
+    ordre.verify(repository).verrouillerGeneration();
+
+    ordre.verify(repository).trouverParDate(DATE);
+
+    ordre.verify(repository).trouverHistorique(
+            DATE.minusDays(30), DATE);
+
+    ordre.verify(generateur).generer(
+            eq(DATE),
+            anyList(),
+            anyList(),
+            anyList(),
+            anyList(),
+            anyList());
+
+    ordre.verify(repository).sauvegarder(DATE, enquete);
+}
+
+@Test
+void neDoitPasVerrouillerSiEnqueteExistante() {
+
+    when(repository.trouverParDate(DATE))
+            .thenReturn(Optional.of(creerEnquete()));
+
+    service.obtenirEnqueteDuJour();
+
+    verify(repository, never())
+            .verrouillerGeneration();
+
+    verifyNoInteractions(generateur);
+}
+
+@Test
+void doitRetrouverUneEnqueteCreeePendantAttente() {
+
+    Enquete enquete = creerEnquete();
+
+    when(repository.trouverParDate(DATE))
+            .thenReturn(
+                    Optional.empty(),
+                    Optional.of(enquete));
+
+    Enquete resultat = service.obtenirEnqueteDuJour();
+
+    assertEquals(enquete, resultat);
+
+    verify(repository).verrouillerGeneration();
+
+    verify(repository, times(2))
+            .trouverParDate(DATE);
+
+    verifyNoInteractions(generateur);
+
+    verify(repository, never())
+            .sauvegarder(any(), any());
+
+    verify(repository, never())
+            .trouverHistorique(any(), any());
+}
+
+@Test
+void doitInterrompreGenerationSiVerrouImpossible() {
+
+    when(repository.trouverParDate(DATE))
+            .thenReturn(Optional.empty());
+
+    doThrow(new IllegalStateException("Verrou indisponible"))
+            .when(repository)
+            .verrouillerGeneration();
+
+    assertThrows(
+            IllegalStateException.class,
+            () -> service.obtenirEnqueteDuJour());
+
+    verifyNoInteractions(generateur);
+
+    verify(repository, never())
+            .sauvegarder(any(), any());
+}
+
 }
