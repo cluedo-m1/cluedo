@@ -1,22 +1,60 @@
+
 <section class="generation">
 
   <div class="introduction">
-    <span class="etiquette">CLUEDO — CAMPUS</span>
+    <span class="etiquette">PROCTOR — CAMPUS</span>
 
-    <h2>Génération d'enquête</h2>
+    <h2>À vous de mener l'enquête</h2>
 
     <p>
-      Une nouvelle affaire vous attend.
+      Chaque jour, une nouvelle affaire vous attend.
       Analysez les indices pour identifier le responsable.
     </p>
 
-    <button
-      type="button"
-      (click)="generer()"
-      [disabled]="chargement()">
-      {{ chargement() ? 'Génération en cours...' :
-         'Générer une enquête' }}
-    </button>
+    <div class="modes">
+
+      <article class="mode">
+        <h3>Enquête du jour</h3>
+
+        <p>
+          Une enquête quotidienne identique pour tous
+          les joueurs.
+        </p>
+
+        <button
+          type="button"
+          (click)="consulterDuJour()"
+          [disabled]="chargement()">
+
+          {{ chargement() && mode() === 'quotidien'
+            ? 'Chargement en cours...'
+            : "Découvrir l'enquête du jour" }}
+
+        </button>
+      </article>
+
+      <article class="mode">
+        <h3>Mode entraînement</h3>
+
+        <p>
+          Générez une nouvelle affaire pour vous entraîner
+          à résoudre des enquêtes.
+        </p>
+
+        <button
+          class="secondaire"
+          type="button"
+          (click)="generer()"
+          [disabled]="chargement()">
+
+          {{ chargement() && mode() === 'entrainement'
+            ? 'Génération en cours...'
+            : 'Générer une enquête' }}
+
+        </button>
+      </article>
+
+    </div>
   </div>
 
   @if (erreur()) {
@@ -26,23 +64,44 @@
   @if (enquete(); as affaire) {
 
     <div class="scenario">
-      <span class="etiquette">NOUVELLE AFFAIRE</span>
+
+      <span class="etiquette">
+        {{ mode() === 'quotidien'
+          ? 'ENQUÊTE DU JOUR'
+          : 'ENQUÊTE D’ENTRAÎNEMENT' }}
+      </span>
+
       <h2>{{ affaire.titre }}</h2>
       <p>{{ affaire.description }}</p>
+
+      @if (mode() === 'quotidien') {
+        <p class="information">
+          Cette affaire est commune à tous les joueurs.
+        </p>
+      }
+
     </div>
 
-    <h3>Les suspects</h3>
+    <h3>Les suspects ({{ affaire.suspects.length }})</h3>
 
     <div class="grille">
+
       @for (suspect of affaire.suspects; track suspect.nom) {
+
         <article class="carte">
-          <div class="avatar">{{ suspect.nom.charAt(0) }}</div>
+
+          <div class="avatar">
+            {{ suspect.nom.charAt(0) }}
+          </div>
+
           <h4>{{ suspect.nom }}</h4>
 
           <p><strong>Autorisations :</strong></p>
 
           @for (acces of suspect.moyensAcces; track acces) {
-            <span class="pastille">{{ formater(acces) }}</span>
+            <span class="pastille">
+              {{ formater(acces) }}
+            </span>
           } @empty {
             <span class="pastille">Aucune</span>
           }
@@ -50,48 +109,75 @@
           <p><strong>Présences :</strong></p>
 
           @for (horaire of suspect.horairesPresence; track horaire) {
-            <span class="pastille">{{ formater(horaire) }}</span>
+            <span class="pastille">
+              {{ formater(horaire) }}
+            </span>
           }
+
         </article>
       }
+
     </div>
 
     <h3>Les lieux</h3>
 
     <div class="grille">
+
       @for (lieu of affaire.lieux; track lieu.nom) {
+
         <article class="carte">
+
           <h4>{{ lieu.nom }}</h4>
-          <p>Accès requis : {{ formater(lieu.moyenAccesRequis) }}</p>
+
+          <p>
+            Accès requis :
+            {{ formater(lieu.moyenAccesRequis) }}
+          </p>
+
         </article>
       }
+
     </div>
 
     <h3>Les horaires possibles</h3>
 
     <div class="domaines">
+
       @for (horaire of affaire.horaires; track horaire) {
-        <span class="pastille">{{ formater(horaire) }}</span>
+        <span class="pastille">
+          {{ formater(horaire) }}
+        </span>
       }
+
     </div>
 
     <h3>Les moyens d'accès possibles</h3>
 
     <div class="domaines">
+
       @for (acces of affaire.moyensAcces; track acces) {
-        <span class="pastille">{{ formater(acces) }}</span>
+        <span class="pastille">
+          {{ formater(acces) }}
+        </span>
       }
+
     </div>
 
     <h3>Les indices ({{ affaire.indices.length }})</h3>
 
     <div class="indices">
+
       @for (indice of affaire.indices; track $index) {
+
         <div class="indice">
+
           <span class="numero">{{ $index + 1 }}</span>
+
           <p>{{ formaterIndice(indice.description) }}</p>
+
         </div>
       }
+
     </div>
 
   }
