@@ -8,6 +8,7 @@ import fr.miage.cluedo.generation.domain.Enquete;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.annotation.Propagation;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -28,6 +29,24 @@ public class EnqueteDuJourPersistenceAdapter
         this.jdbc = jdbc;
         this.repository = repository;
     }
+
+
+
+
+
+    @Override
+@Transactional(propagation = Propagation.MANDATORY)
+public void verrouillerGeneration() {
+
+    jdbc.queryForObject("""
+            SELECT id
+            FROM generation_verrou_quotidien
+            WHERE id = 1
+            FOR UPDATE
+            """,
+            Integer.class
+    );
+}
 
     @Override
     @Transactional(readOnly = true)

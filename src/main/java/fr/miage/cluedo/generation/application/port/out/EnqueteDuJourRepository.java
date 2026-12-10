@@ -17,4 +17,5 @@ public interface EnqueteDuJourRepository {
     );
 
     void sauvegarder(LocalDate date, Enquete enquete);
+    void verrouillerGeneration();
 }

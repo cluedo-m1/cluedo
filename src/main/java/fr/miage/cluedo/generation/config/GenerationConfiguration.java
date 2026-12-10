@@ -16,8 +16,13 @@ import fr.miage.cluedo.generation.domain.GenerateurEnqueteDuJour;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.TransactionDefinition;
+import org.springframework.transaction.support.TransactionTemplate;
+
 import java.time.Clock;
 import java.time.ZoneId;
+import java.util.Objects;
 
 @Configuration
 public class GenerationConfiguration {
@@ -44,11 +49,23 @@ public class GenerationConfiguration {
     @Bean
     public GenererEnqueteDuJourUseCase genererEnqueteDuJourUseCase(
             GenerateurEnqueteDuJour generateur,
-            EnqueteDuJourRepository repository) {
+            EnqueteDuJourRepository repository,
+            PlatformTransactionManager transactionManager) {
 
-        return new ServiceGenerationEnqueteDuJour(
-                generateur,
-                repository,
-                Clock.system(ZoneId.of("Europe/Paris")));
+        ServiceGenerationEnqueteDuJour service =
+                new ServiceGenerationEnqueteDuJour(
+                        generateur,
+                        repository,
+                        Clock.system(ZoneId.of("Europe/Paris")));
+
+        TransactionTemplate transaction =
+                new TransactionTemplate(transactionManager);
+
+        transaction.setIsolationLevel(
+                TransactionDefinition.ISOLATION_READ_COMMITTED);
+
+        return () -> Objects.requireNonNull(
+                transaction.execute(
+                        status -> service.obtenirEnqueteDuJour()));
     }
 }

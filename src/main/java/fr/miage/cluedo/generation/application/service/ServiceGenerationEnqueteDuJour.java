@@ -5,6 +5,7 @@ import fr.miage.cluedo.generation.application.port.in.GenererEnqueteDuJourUseCas
 import fr.miage.cluedo.generation.application.port.out.EnqueteDuJourRepository;
 import fr.miage.cluedo.generation.domain.*;
 
+
 import java.time.Clock;
 import java.time.LocalDate;
 import java.util.List;
@@ -31,12 +32,12 @@ public final class ServiceGenerationEnqueteDuJour
     }
 
     @Override
+   
     public Enquete obtenirEnqueteDuJour() {
 
-        // 1. Recuperer la date du jour
         LocalDate date = LocalDate.now(clock);
 
-        // 2. Verifier si une enquete existe deja
+        // 1. Rechercher une enquete existante
         Optional<Enquete> existante =
                 repository.trouverParDate(date);
 
@@ -44,20 +45,33 @@ public final class ServiceGenerationEnqueteDuJour
             return existante.get();
         }
 
-        // 3. Recuperer les 30 derniers jours
+        // 2. Obtenir le verrou transactionnel
+        repository.verrouillerGeneration();
+
+        // 3. Recalculer la date apres une eventuelle attente
+        LocalDate dateGeneration = LocalDate.now(clock);
+
+        // 4. Verifier de nouveau apres le verrouillage
+        existante = repository.trouverParDate(dateGeneration);
+
+        if (existante.isPresent()) {
+            return existante.get();
+        }
+
+        // 5. Recuperer les 30 derniers jours
         List<Enquete> historique =
                 repository.trouverHistorique(
-                        date.minusDays(HISTORIQUE_JOURS),
-                        date);
+                        dateGeneration.minusDays(HISTORIQUE_JOURS),
+                        dateGeneration);
 
-        // 4. Selectionner quatre suspects
+        // 6. Selectionner quatre suspects
         List<Suspect> suspects =
                 CatalogueEnqueteDuJour
-                        .selectionnerSuspects(date);
+                        .selectionnerSuspects(dateGeneration);
 
-        // 5. Generer une enquete suffisamment differente
+        // 7. Generer une enquete suffisamment differente
         Enquete enquete = generateur.generer(
-                date,
+                dateGeneration,
                 suspects,
                 CatalogueEnquete.lieux(),
                 CatalogueEnquete.horaires(),
@@ -66,13 +80,13 @@ public final class ServiceGenerationEnqueteDuJour
         ).orElseThrow(() ->
                 new GenerationImpossibleException(
                     "Impossible de generer une enquete "
-                    + "suffisamment differente pour le " + date
+                    + "suffisamment differente pour le "
+                    + dateGeneration
                 ));
 
-        // 6. Sauvegarder l'enquete quotidienne
-        repository.sauvegarder(date, enquete);
+        // 8. Sauvegarder l'enquete
+        repository.sauvegarder(dateGeneration, enquete);
 
-        // 7. Retourner l'enquete
         return enquete;
     }
 }
