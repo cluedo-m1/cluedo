@@ -41,6 +41,11 @@ export class GenerationService {
       `${API_URL}/enquetes`, {}
     );
   }
+  consulterDuJour(): Observable<Enquete> {
+  return this.http.get<Enquete>(
+    `${API_URL}/enquetes/du-jour`
+  );
+}
 
   consulter(id: string): Observable<Enquete> {
     return this.http.get<Enquete>(

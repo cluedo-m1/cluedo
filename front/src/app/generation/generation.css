@@ -133,3 +133,69 @@ button:disabled {
   background: #fef2f2;
   border-radius: 8px;
 }
+
+
+.modes {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(240px, 1fr)
+  );
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.mode {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+  background: #ffffff0a;
+}
+
+.mode h3 {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+
+.mode p {
+  color: #dbeafe;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.mode button {
+  width: 100%;
+}
+
+button.secondaire {
+  background: transparent;
+  border: 1px solid #93c5fd;
+  color: white;
+}
+
+button.secondaire:hover {
+  background: #ffffff15;
+}
+
+.information {
+  font-size: 14px;
+  font-weight: bold;
+  color: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .generation {
+    padding: 10px;
+    margin: 10px auto;
+  }
+
+  .introduction {
+    padding: 20px;
+  }
+
+  .modes {
+    grid-template-columns: 1fr;
+  }
+}
