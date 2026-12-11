@@ -1,11 +1,9 @@
-
 package fr.miage.cluedo.generation.domain;
 
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
-import java.util.Random;
 import java.util.Base64;
 import java.security.SecureRandom;
 
@@ -13,6 +11,9 @@ public final class GenerateurEnqueteDuJour {
 
     public static final double SEUIL_PAR_DEFAUT = 0.4;
     public static final int MAX_TENTATIVES_PAR_DEFAUT = 100;
+
+    private static final SecureRandom SECURE_RANDOM =
+            new SecureRandom();
 
     private final double seuil;
     private final int maxTentatives;
@@ -59,7 +60,7 @@ public final class GenerateurEnqueteDuJour {
 
         byte[] secret = new byte[32];
 
-        new SecureRandom().nextBytes(secret);
+        SECURE_RANDOM.nextBytes(secret);
 
         return Base64.getEncoder().encodeToString(secret);
     }
@@ -75,13 +76,11 @@ public final class GenerateurEnqueteDuJour {
         Objects.requireNonNull(date);
         Objects.requireNonNull(historique);
 
-        Random alea = new Random(graine.calculer(date));
-
         for (int tentative = 0;
              tentative < maxTentatives;
              tentative++) {
 
-            long seed = alea.nextLong();
+            long seed = graine.calculer(date, tentative);
 
             Optional<Enquete> resultat =
                     generateur.generer(

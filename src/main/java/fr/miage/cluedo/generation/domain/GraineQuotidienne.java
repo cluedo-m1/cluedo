@@ -1,4 +1,3 @@
-
 package fr.miage.cluedo.generation.domain;
 
 import javax.crypto.Mac;
@@ -11,6 +10,8 @@ import java.util.Objects;
 import java.time.LocalDate;
 
 public final class GraineQuotidienne {
+
+    private static final String ALGORITHME = "HmacSHA256";
 
     private final byte[] secret;
 
@@ -30,16 +31,31 @@ public final class GraineQuotidienne {
 
         Objects.requireNonNull(date);
 
+        return deriver("PROCTOR:" + date);
+    }
+
+    public long calculer(LocalDate date, int tentative) {
+
+        Objects.requireNonNull(date);
+
+        if (tentative < 0) {
+            throw new IllegalArgumentException(
+                    "Le numero de tentative doit etre positif ou nul");
+        }
+
+        return deriver("PROCTOR:" + date + ":" + tentative);
+    }
+
+    private long deriver(String message) {
+
         try {
 
-            Mac mac = Mac.getInstance("HmacSHA256");
+            Mac mac = Mac.getInstance(ALGORITHME);
 
-            mac.init(new SecretKeySpec(
-                    secret, "HmacSHA256"));
+            mac.init(new SecretKeySpec(secret, ALGORITHME));
 
             byte[] resultat = mac.doFinal(
-                    ("PROCTOR:" + date)
-                            .getBytes(StandardCharsets.UTF_8));
+                    message.getBytes(StandardCharsets.UTF_8));
 
             return ByteBuffer.wrap(resultat).getLong();
 
