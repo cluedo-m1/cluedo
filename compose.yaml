@@ -1,14 +1,45 @@
+# docker compose up -d                          : PostgreSQL seul (développement avec ./gradlew bootRun)
+# docker compose --profile app up --build -d    : toute l'application (base, API, front)
 services:
   db:
     image: postgres:17
     environment:
       POSTGRES_DB: cluedo
       POSTGRES_USER: cluedo
-      POSTGRES_PASSWORD: cluedo
+      # valeur de développement, surchargeable par la variable d'environnement du même nom
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cluedo}
     ports:
       - "5432:5432"
     volumes:
       - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cluedo -d cluedo"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    profiles: [app]
+    build: .
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/cluedo
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-cluedo}
+      SPRING_PROFILES_ACTIVE: demo
+      # les features d'une itération réservent des numéros de migration qui ne sont pas fusionnés dans l'ordre
+      SPRING_FLYWAY_OUT_OF_ORDER: "true"
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  front:
+    profiles: [app]
+    build: ./front
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
 
 volumes:
   db-data:
