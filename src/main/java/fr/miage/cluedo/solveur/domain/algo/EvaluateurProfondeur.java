@@ -64,7 +64,7 @@ public final class EvaluateurProfondeur {
                         aRetirer.add(new Retrait(
                                 exclusion.variable(),
                                 exclusion.valeur(),
-                                exclusion.toString(),
+                                exclusion.variable() + " ne peut pas être " + exclusion.valeur(),
                                 List.of()));
                     }
                 }
