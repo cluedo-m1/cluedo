@@ -78,6 +78,16 @@ export interface VerificationTrajet {
   dureeMinimale: number | null;
 }
 
+/** F3 v0.2.0 : le campus du jour, tel que renvoyé par GET /campus/du-jour. */
+export type NiveauCampus = 'FACILE' | 'MOYENNE' | 'DIFFICILE';
+
+export interface CampusDuJour {
+  niveau: NiveauCampus;
+  date: string;
+  batiments: { code: string; nom: string }[];
+  connexions: { depart: string; arrivee: string; duree: number }[];
+}
+
 export interface ScoreRequete {
   pseudoJoueur: string;
   indicesUtilisesIds: number[];
@@ -125,10 +135,22 @@ export class ApiService {
     return this.http.get<Score[]>(`${API_URL}/joueur/enquetes/${enqueteId}/scores`);
   }
 
-  /** F3 : le trajet est-il possible dans le temps écoulé ? */
+    /** F3 : le trajet est-il possible dans le temps écoulé ? */
   verifierTrajet(depart: string, arrivee: string, duree: number): Observable<VerificationTrajet> {
     return this.http.get<VerificationTrajet>(`${API_URL}/campus/trajets/verification`, {
       params: { depart, arrivee, duree },
+    });
+  }
+
+  /** F3 v0.2.0 : le campus du jour du niveau demandé. */
+  campusDuJour(niveau: NiveauCampus): Observable<CampusDuJour> {
+    return this.http.get<CampusDuJour>(`${API_URL}/campus/du-jour`, { params: { niveau } });
+  }
+
+  /** F3 v0.2.0 : le trajet est-il possible sur le campus du jour ? */
+  verifierTrajetDuJour(niveau: NiveauCampus, depart: string, arrivee: string, duree: number): Observable<VerificationTrajet> {
+    return this.http.get<VerificationTrajet>(`${API_URL}/campus/du-jour/trajets/verification`, {
+      params: { niveau, depart, arrivee, duree },
     });
   }
 }

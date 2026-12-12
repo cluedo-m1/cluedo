@@ -1,26 +1,46 @@
-```html
-<h2>Vérifier un trajet</h2>
+<h2>Vérifier un trajet sur le campus du jour</h2>
 
 <p>Un suspect a été vu dans deux bâtiments. A-t-il eu le temps de faire le trajet ?</p>
 
-<form (submit)="$event.preventDefault(); verifier(depart.value, arrivee.value, duree.value)">
-  <label>
-    Départ
-    <input #depart placeholder="VEIL" required />
-  </label>
+<label>
+  Niveau
+  <select (change)="chargerCampus($any($event.target).value)">
+    @for (n of niveaux; track n) {
+      <option [value]="n" [selected]="n === niveau()">{{ n }}</option>
+    }
+  </select>
+</label>
 
-  <label>
-    Arrivée
-    <input #arrivee placeholder="RAM" required />
-  </label>
+@if (campus(); as c) {
+  <p>Campus du {{ c.date }} : {{ c.batiments.length }} bâtiments.</p>
 
-  <label>
-    Temps écoulé (min)
-    <input #duree type="number" min="0" required />
-  </label>
+  <form (submit)="$event.preventDefault(); verifier(depart.value, arrivee.value, duree.value)">
+    <label>
+      Départ
+      <select #depart required>
+        @for (b of c.batiments; track b.code) {
+          <option [value]="b.code">{{ b.code }} – {{ b.nom }}</option>
+        }
+      </select>
+    </label>
 
-  <button type="submit">Vérifier</button>
-</form>
+    <label>
+      Arrivée
+      <select #arrivee required>
+        @for (b of c.batiments; track b.code) {
+          <option [value]="b.code">{{ b.code }} – {{ b.nom }}</option>
+        }
+      </select>
+    </label>
+
+    <label>
+      Temps écoulé (min)
+      <input #duree type="number" min="0" required />
+    </label>
+
+    <button type="submit">Vérifier</button>
+  </form>
+}
 
 @if (erreur()) {
   <p class="erreur" role="alert">{{ erreur() }}</p>
@@ -28,13 +48,9 @@
 
 @if (resultat(); as r) {
   @if (r.possible) {
-    <p class="succes">
-      ✅ Trajet possible : il faut au minimum {{ r.dureeMinimale }} min.
-    </p>
+    <p class="succes">✅ Trajet possible : il faut au minimum {{ r.dureeMinimale }} min.</p>
   } @else if (r.dureeMinimale === null) {
-    <p class="erreur">
-      ❌ Aucun chemin ne relie ces deux bâtiments.
-    </p>
+    <p class="erreur">❌ Aucun chemin ne relie ces deux bâtiments.</p>
   } @else {
     <p class="erreur">
       ❌ Trajet impossible : il faut au minimum {{ r.dureeMinimale }} min,
@@ -42,4 +58,3 @@
     </p>
   }
 }
-```
