@@ -1,15 +1,16 @@
+
 package fr.miage.cluedo.generation.adapter.in.web;
 
 import fr.miage.cluedo.generation.application.port.in.GenererEnqueteUseCase;
+import fr.miage.cluedo.generation.application.port.in.GenererEnqueteDuJourUseCase;
 import fr.miage.cluedo.generation.application.port.out.EnqueteRepository;
 import fr.miage.cluedo.generation.domain.*;
 
+import org.springframework.http.CacheControl;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.net.URI;
-import java.util.List;
-import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
 
@@ -19,13 +20,16 @@ public class GenerationController {
 
     private final GenererEnqueteUseCase service;
     private final EnqueteRepository repository;
+    private final GenererEnqueteDuJourUseCase serviceDuJour;
 
     public GenerationController(
             GenererEnqueteUseCase service,
-            EnqueteRepository repository) {
+            EnqueteRepository repository,
+            GenererEnqueteDuJourUseCase serviceDuJour) {
 
         this.service = service;
         this.repository = repository;
+        this.serviceDuJour = serviceDuJour;
     }
 
     @PostMapping
@@ -36,47 +40,27 @@ public class GenerationController {
                 ? request.seed()
                 : ThreadLocalRandom.current().nextLong();
 
-        List<Suspect> suspects = List.of(
-                new Suspect("Alice",
-                        Set.of(MoyenAcces.CLE),
-                        Set.of(Horaire.NEUF_HEURES,
-                               Horaire.DIX_HEURES)),
-
-                new Suspect("Thomas",
-                        Set.of(MoyenAcces.BADGE),
-                        Set.of(Horaire.DIX_HEURES,
-                               Horaire.ONZE_HEURES)),
-
-                new Suspect("Emma",
-                        Set.of(MoyenAcces.CLE,
-                               MoyenAcces.BADGE),
-                        Set.of(Horaire.values())),
-
-                new Suspect("Lucas",
-                        Set.of(),
-                        Set.of(Horaire.NEUF_HEURES,
-                               Horaire.ONZE_HEURES))
-        );
-
-        List<Lieu> lieux = List.of(
-                new Lieu("Bibliothèque",
-                        MoyenAcces.ACCES_LIBRE),
-                new Lieu("Secrétariat",
-                        MoyenAcces.CLE),
-                new Lieu("Salle informatique",
-                        MoyenAcces.BADGE)
-        );
-
         Enquete enquete = service.generer(
-                suspects,
-                lieux,
-                List.of(Horaire.values()),
-                List.of(MoyenAcces.values()),
+                CatalogueEnquete.suspects(),
+                CatalogueEnquete.lieux(),
+                CatalogueEnquete.horaires(),
+                CatalogueEnquete.moyensAcces(),
                 seed);
 
         return ResponseEntity
                 .created(URI.create(
                         "/api/v1/enquetes/" + enquete.id()))
+                .body(EnqueteResponse.depuis(enquete));
+    }
+
+    @GetMapping("/du-jour")
+    public ResponseEntity<EnqueteResponse> consulterDuJour() {
+
+        Enquete enquete =
+                serviceDuJour.obtenirEnqueteDuJour();
+
+        return ResponseEntity.ok()
+                .cacheControl(CacheControl.noStore())
                 .body(EnqueteResponse.depuis(enquete));
     }
 
