@@ -975,3 +975,11 @@ Pour la rédaction de cette section, l’IA a été utilisée comme aide à la f
 Chiffres obtenus en faisant la moyenne des estimations des quatre features (F1 à F4), déclarées dans leurs fiches.
 
 Le seul dépassement concerne le Code (73 % pour un plafond de 70 %). Il s'explique par le code technique (persistance JPA, API REST, écrans Angular), généré avec l'IA puis relu, pour livrer les quatre features de bout en bout dans le délai ; le détail par feature figure dans chaque fiche. Le haut niveau reste sous ses plafonds, avec 27 % en moyenne pour 30 % autorisés : l'idéation, la conception et l'algorithmique sont restées principalement humaines.
+
+## Version v0.2.0
+
+![Part IA par compétence de l'équipe, v0.2.0](part-ia/equipe-v0.2.0.svg){ width=100% }
+
+Chiffres obtenus en faisant la moyenne des estimations des quatre features (F1 à F4), déclarées dans leurs fiches.
+
+L'équipe a écrit elle-même une part croissante de son code : la part de l'IA dans le code passe de 73 % en v0.1.0 à 65 % en v0.2.0, et tous les axes du bas niveau restent sous leurs plafonds. En revanche, quatre axes du haut niveau dépassent leur plafond : l'idéation (35 % pour 30 %), la conception (35 % pour 30 %), l'algorithmique (32 % pour 30 %) et la validation (22 % pour 20 %). Ces dépassements s'expliquent par le changement de direction demandé en cours de projet, qui a obligé l'équipe à repenser rapidement ses fonctionnalités, en s'appuyant davantage sur l'IA pour explorer de nouvelles idées ; le détail par feature figure dans chaque fiche. Pour la v1.0.0, l'équipe vise à ramener ces axes sous leurs plafonds.
