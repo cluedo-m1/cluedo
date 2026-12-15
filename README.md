@@ -19,26 +19,24 @@ PROCTOR est un jeu d'enquête de déduction sur un campus universitaire fictif :
 | v0.1.0 | Moteur de déduction (Rafael) | Propagation de contraintes (AC-3) et retour arrière | [fiche](doc/features/v0.1.0-F2-moteur-deduction.md) |
 | v0.1.0 | Graphe spatio-temporel du campus (Ilies) | Cheminement sur graphe orienté horodaté | [fiche](doc/features/v0.1.0-F3-graphe-campus.md) |
 | v0.1.0 | Filtrage d'hypothèses (Nathan) | Dénombrement des scénarios compatibles (énumération par retour arrière) | [fiche](doc/features/v0.1.0-F4-filtrage-hypotheses.md) |
-| v0.2.0 | Indices minimaux à solution unique (Steven) | Réduction d'ensemble minimal (unsat core / hill-climbing) | |
-| v0.2.0 | Évaluation de la difficulté (Rafael) | Profondeur d'arbre de preuve logique | |
-| v0.2.0 | Témoignages et mensonges réfutables (Ilies) | Détection d'incohérences par logique modale | |
-| v0.2.0 | Indice adaptatif (Nathan) | Gain d'information (entropie de Shannon) | |
+| v0.2.0 | Enquête du jour (Steven) | Distance de Jaccard et génération par rejet | [fiche](doc/features/v0.2.0-F1-enquete-du-jour.md) |
+| v0.2.0 | Évaluation de la difficulté (Rafael) | Profondeur d'arbre de preuve | [fiche](doc/features/v0.2.0-F2-evaluation-difficulte.md) |
+| v0.2.0 | Campus du jour (Ilies) | Kruskal et Union-Find | [fiche](doc/features/v0.2.0-F3-campus-du-jour.md) |
+| v0.2.0 | Score comparé au meilleur possible (Nathan) | Parcours en largeur des sous-ensembles d'indices | [fiche](doc/features/v0.2.0-F4-score-optimal.md) |
 | v1.0.0 | Génération à difficulté cible (Steven) | Recherche locale (recuit simulé) | |
-| v1.0.0 | Explication pas à pas de la solution (Rafael) | Extraction et linéarisation de preuve formelle | |
-| v1.0.0 | Génération procédurale des plans (Ilies) | Partitionnement binaire d'espace (BSP) | |
-| v1.0.0 | Affaire du jour et score optimal (Nathan) | Plus court chemin dans l'espace des indices (parcours en largeur) | |
+| v1.0.0 | Explication pas à pas de la solution (Rafael) | Extraction et linéarisation de preuve | |
+| v1.0.0 | Itinéraire du coupable, à valider (Ilies) | Chemin sous contraintes de temps | |
+| v1.0.0 | Classement des joueurs (Nathan) | Cote Elo | |
 
-## État de la v0.1.0
+## État de la v0.2.0
 
 | Attendu | État |
 |---|---|
-| Une feature majeure par étudiant | Les quatre features sont intégrées dans `develop` après relecture |
-| Tag `v0.1.0` | À poser sur `main` après la fusion de `develop` |
-| Intégration continue | Workflow `ci.yml` : build, tests, règles d'architecture, couverture |
-| Couverture et qualité | Rapport JaCoCo local ; badges Codecov et SonarCloud actifs une fois les jetons configurés |
-| Page de projet | Publiée par `pages.yml` après la fusion dans `main` |
+| Une feature par étudiant | Les quatre features sont intégrées |
+| Conteneurisation | `docker compose --profile app up --build -d` |
+| Intégration continue | Build, tests du back et du front, démarrage des conteneurs |
+| Qualité | Codecov et SonarCloud |
 | Dossier de projet | `doc/dossier.md`, compilé en PDF par `make -C doc` |
-| Conteneurisation | Prévue en v0.2.0 ; `compose.yaml` fournit déjà PostgreSQL |
 
 ## Lancer
 
@@ -56,6 +54,20 @@ docker compose up -d                                              # PostgreSQL 1
 - Santé : http://localhost:8080/actuator/health
 
 Le front et le back se lancent dans deux terminaux séparés.
+
+## Lancer avec Docker
+
+```bash
+docker compose --profile app up --build -d   # base, API et front
+docker compose --profile app down
+```
+
+## Démonstration : la v0.2.0
+
+- Affaire du jour : http://localhost:4200/generation
+- Campus du jour et trajets : http://localhost:4200/trajets
+- Accusation finale et score : http://localhost:4200/enquetes/2
+- Difficulté d'une enquête : `POST /api/v1/deduction/difficulte` dans Swagger UI
 
 ## Démonstration : le moteur de déduction
 
@@ -77,7 +89,7 @@ Dans le front (http://localhost:4200), le bouton « Résoudre l'enquête » rejo
 
 - [Dossier de projet](doc/dossier.md) : projet, plan des features, architecture, protocole IA.
 - [Fiches de features](doc/features/) : une fiche par feature, avec l'algorithme, les tests et la part IA.
-- [`doc/part-ia.json`](doc/part-ia.json) : part IA déclarée par compétence (araignée du dossier).
+- [`doc/part-ia/equipe-v0.2.0.json` (v0.2.0)](doc/part-ia.json) : part IA déclarée par compétence (araignée du dossier).
 - [`CLAUDE.md`](CLAUDE.md) et [`CONTRIBUTING.md`](CONTRIBUTING.md) : règles de travail.
 
 ## Tester
@@ -136,24 +148,24 @@ Les dépendances vont toujours vers le domaine : `ArchitectureHexagonaleTest` fa
 make -C doc              # pandoc + WeasyPrint (pip install weasyprint) ; mise en page dans doc/style.css
 ```
 
-L'araignée « part IA / part humaine » est générée depuis `doc/part-ia.json` à chaque compilation.
+L'araignée « part IA / part humaine » est générée depuis `doc/part-ia/equipe-v0.2.0.json` (v0.2.0) à chaque compilation.
 
 ## Livrer une version
 
 Pousser un tag suffit : la CI construit l'application et la documentation, puis publie la release avec le jar et `dossier.pdf`.
 
 ```bash
-git tag -a v0.1.0 -m "Livraison v0.1.0" && git push origin v0.1.0
+git tag -a v0.2.0 -m "Livraison v0.2.0" && git push origin v0.2.0
 ```
 
 ## Équipe
 
-| Membre | GitHub | Feature v0.1.0 |
-|---|---|---|
-| Steven Kamel | [@Stevenkml](https://github.com/Stevenkml) | Affaire tirée sous contraintes |
-| Rafael Rodrigues | [@rdsrafa](https://github.com/rdsrafa) | Moteur de déduction |
-| Ilies Hamadene | [@Deep0315](https://github.com/Deep0315) | Graphe spatio-temporel du campus |
-| Nathan Eullaffroy | [@neullaffroy](https://github.com/neullaffroy) | Filtrage d'hypothèses |
+| Membre | GitHub | Feature v0.1.0 | Feature v0.2.0 |
+|---|---|---|---|
+| Steven Kamel | [@Stevenkml](https://github.com/Stevenkml) | Affaire tirée sous contraintes | Enquête du jour |
+| Rafael Rodrigues | [@rdsrafa](https://github.com/rdsrafa) | Moteur de déduction | Évaluation de la difficulté |
+| Ilies Hamadene | [@Deep0315](https://github.com/Deep0315) | Graphe spatio-temporel du campus | Campus du jour |
+| Nathan Eullaffroy | [@neullaffroy](https://github.com/neullaffroy) | Filtrage d'hypothèses | Score comparé au meilleur possible |
 
 ## Contribuer
 
