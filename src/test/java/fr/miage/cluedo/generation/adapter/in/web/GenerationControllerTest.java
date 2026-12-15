@@ -85,4 +85,70 @@ class GenerationControllerTest {
                 .content("{\"seed\":\"abc\"}"))
                 .andExpect(status().isBadRequest());
     }
+
+
+@Test
+void doitRetournerEnqueteDuJour() throws Exception {
+
+    mvc().perform(get("/api/v1/enquetes/du-jour"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.id").exists())
+            .andExpect(jsonPath("$.suspects.length()").value(4))
+            .andExpect(jsonPath("$.lieux.length()").value(3))
+            .andExpect(jsonPath("$.indices").isNotEmpty());
+}
+
+@Test
+void neDoitPasExposerSolutionDuJour() throws Exception {
+
+    mvc().perform(get("/api/v1/enquetes/du-jour"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.solution").doesNotExist())
+            .andExpect(jsonPath("$.seed").doesNotExist());
+}
+
+@Test
+void doitRetournerLaMemeEnqueteDuJour()
+        throws Exception {
+
+    String premiere = mvc()
+            .perform(get("/api/v1/enquetes/du-jour"))
+            .andExpect(status().isOk())
+            .andReturn()
+            .getResponse()
+            .getContentAsString();
+
+    mvc().perform(get("/api/v1/enquetes/du-jour"))
+            .andExpect(status().isOk())
+            .andExpect(content().json(premiere));
+}
+
+@Test
+void doitEmpecherLaMiseEnCache() throws Exception {
+
+    mvc().perform(get("/api/v1/enquetes/du-jour"))
+            .andExpect(status().isOk())
+            .andExpect(header().string(
+                    "Cache-Control", "no-store"));
+}
+
+@Test
+void doitIgnorerUneSeedFournieParLeJoueur()
+        throws Exception {
+
+    String premiere = mvc()
+            .perform(get("/api/v1/enquetes/du-jour")
+                    .param("seed", "42"))
+            .andExpect(status().isOk())
+            .andReturn()
+            .getResponse()
+            .getContentAsString();
+
+    mvc().perform(get("/api/v1/enquetes/du-jour")
+                    .param("seed", "123"))
+            .andExpect(status().isOk())
+            .andExpect(content().json(premiere));
+}
+
+
 }

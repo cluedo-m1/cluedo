@@ -13,6 +13,11 @@ IMAGES = \
 	part-ia/f3-graphe-campus.svg \
 	part-ia/f4-filtrage-hypotheses.svg \
 	part-ia/dossier-lancement.png \
+	part-ia/f1-enquete-du-jour.svg \
+	part-ia/f2-evaluation-difficulte.svg \
+	part-ia/f3-campus-du-jour.svg \
+	part-ia/f4-score-optimal.svg \
+	part-ia/equipe-v0.2.0.svg \
 	part-ia.svg \
 	outils/f1-diagramme-classe.jpeg \
 	outils/f2-diagramme-classe.png \

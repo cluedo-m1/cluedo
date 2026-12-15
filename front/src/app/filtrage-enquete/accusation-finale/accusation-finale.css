@@ -1,0 +1,9 @@
+.accusation { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd; }
+.discret { margin: 0 0 0.75rem; color: #666; font-size: 0.85rem; }
+.erreur { color: #b00020; }
+input, button { padding: 0.4rem 0.6rem; font: inherit; margin: 0 0.5rem; }
+.points { margin: 0.75rem 0 0; font-size: 2rem; font-weight: 700; }
+.chance { color: #8a5a00; font-weight: 600; }
+.optimaux li { color: #1f6f43; }
+table { border-collapse: collapse; }
+th, td { padding: 0.25rem 0.75rem; border-bottom: 1px solid #eee; text-align: left; }

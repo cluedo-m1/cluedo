@@ -1,4 +1,6 @@
+
 import { Component, inject, signal } from '@angular/core';
+import { Observable } from 'rxjs';
 import { GenerationService, Enquete } from './generation.service';
 
 @Component({
@@ -12,21 +14,44 @@ export class Generation {
   readonly enquete = signal<Enquete | null>(null);
   readonly chargement = signal(false);
   readonly erreur = signal('');
+  readonly mode = signal<'quotidien' | 'entrainement' | null>(null);
 
   generer(): void {
+    this.charger(
+      'entrainement',
+      () => this.service.generer(),
+      'Impossible de générer une enquête.'
+    );
+  }
+
+  consulterDuJour(): void {
+    this.charger(
+      'quotidien',
+      () => this.service.consulterDuJour(),
+      "Impossible de charger l'enquête du jour."
+    );
+  }
+
+  private charger(
+    mode: 'quotidien' | 'entrainement',
+    requete: () => Observable<Enquete>,
+    messageErreur: string
+  ): void {
     if (this.chargement()) return;
 
     this.chargement.set(true);
     this.erreur.set('');
+    this.enquete.set(null);
+    this.mode.set(mode);
 
-    this.service.generer().subscribe({
+    requete().subscribe({
       next: (enquete) => {
         this.enquete.set(enquete);
         this.chargement.set(false);
       },
       error: (e) => {
         this.erreur.set(
-          e.error?.detail ?? 'Impossible de générer une enquête.'
+          e.error?.detail ?? messageErreur
         );
         this.chargement.set(false);
       }

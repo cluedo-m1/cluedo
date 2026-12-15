@@ -48,6 +48,8 @@
     </section>
   </div>
 
+  <app-accusation-finale [enquete]="e" [indicesActifs]="indicesActifs()" [hypothese]="hypothese()" />
+
   @if (resultat(); as r) {
     <section class="resultat" aria-labelledby="titre-resultat" aria-live="polite">
       <h3 id="titre-resultat">Scénarios compatibles</h3>

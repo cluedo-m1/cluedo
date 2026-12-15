@@ -1,0 +1,63 @@
+<section class="accusation" aria-labelledby="titre-accusation">
+  <h3 id="titre-accusation">Soumettre mon accusation finale</h3>
+  <p class="discret">
+    Votre hypothèse devient l'accusation, et les indices cochés comptent comme utilisés.
+  </p>
+
+  <label for="pseudo">Pseudo</label>
+  <input #champ id="pseudo" type="text" maxlength="50" [value]="pseudo()" (input)="pseudo.set(champ.value)" />
+  <button type="button" class="soumettre" [disabled]="!pret() || envoiEnCours()" (click)="soumettre()">
+    Accuser
+  </button>
+
+  @if (erreur()) {
+    <p class="erreur" role="alert">{{ erreur() }}</p>
+  }
+
+  @if (score(); as s) {
+    <div class="verdict" aria-live="polite">
+      @if (s.resolu) {
+        <p class="points">{{ s.scorePoints }} points</p>
+        <p>
+          Tu as résolu l'enquête en {{ s.nbIndicesUtilises }} indice(s) ; le meilleur score possible était
+          {{ s.meilleurScorePossible }}.
+        </p>
+        @if (s.coupDeChance) {
+          <p class="chance">Coup de chance : tes indices ne suffisaient pas, le score est plafonné à 50.</p>
+        }
+      } @else {
+        <p class="points">0 point</p>
+        <p>Mauvaise accusation. Le meilleur score possible était {{ s.meilleurScorePossible }} indice(s).</p>
+      }
+
+      <h4>Une combinaison optimale</h4>
+      <ul class="optimaux">
+        @for (indice of indicesOptimaux(); track indice.id) {
+          <li>{{ indice.libelle }}</li>
+        }
+      </ul>
+    </div>
+  }
+
+  @if (historique().length > 0) {
+    <h4>Dernières parties sur cette enquête</h4>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Pseudo</th>
+          <th scope="col">Indices</th>
+          <th scope="col">Points</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (partie of historique(); track partie.id) {
+          <tr>
+            <td>{{ partie.pseudoJoueur }}</td>
+            <td>{{ partie.nbIndicesUtilises }}</td>
+            <td>{{ partie.scorePoints }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</section>

@@ -61,6 +61,21 @@ public record EnqueteFiltrage(long id, String titre, List<VariableEnquete> varia
         return actives;
     }
 
+    /**
+     * Une accusation finale fixe une valeur valide pour chacune des variables, ni plus ni moins.
+     *
+     * @throws EnqueteInvalideException si une variable manque, est inconnue ou reçoit une valeur hors domaine
+     */
+    public void verifierAccusationComplete(HypotheseJoueur accusation) {
+        Set<VariableId> attendues =
+                variables.stream().map(VariableEnquete::id).collect(Collectors.toSet());
+        if (accusation == null || !accusation.valeursFixees().keySet().equals(attendues)) {
+            throw new EnqueteInvalideException("L'accusation finale doit fixer exactement une valeur pour chacune des "
+                    + variables.size() + " variables");
+        }
+        accusation.enClauses().forEach(this::verifierCoherence);
+    }
+
     /** Lève {@link EnqueteInvalideException} si la clause cite une variable inconnue ou une valeur hors domaine. */
     public void verifierCoherence(ContrainteLogique clause) {
         verifierCoherence(variables, clause);
